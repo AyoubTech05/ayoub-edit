@@ -1,0 +1,746 @@
+[
+  {
+    "category": "Analog",
+    "id": "analog_1",
+    "name": "Analog 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_01.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_2",
+    "name": "Analog 02",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_02.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_3",
+    "name": "Analog 03",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_03.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_4",
+    "name": "Analog 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_04.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_5",
+    "name": "Analog 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_05.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_6",
+    "name": "Analog 06",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_06.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_7",
+    "name": "Analog 07",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_07.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_8",
+    "name": "Analog 08",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_08.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_9",
+    "name": "Analog 09",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_09.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_09.png"
+  },
+  {
+    "category": "Analog",
+    "id": "analog_10",
+    "name": "Analog 10",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_10.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_10.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_01",
+    "name": "Digital 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_01.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_02",
+    "name": "Digital 02",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_02.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_03",
+    "name": "Digital 03",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_03.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_04",
+    "name": "Digital 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_04.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_05",
+    "name": "Digital 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_05.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_06",
+    "name": "Digital 06",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_06.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_07",
+    "name": "Digital 07",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_07.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_08",
+    "name": "Digital 08",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_08.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_09",
+    "name": "Digital 09",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_09.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_09.png"
+  },
+  {
+    "category": "Digital",
+    "id": "digital_10",
+    "name": "Digital 10",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_10.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_10.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_1",
+    "name": "Flash 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_01.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_2",
+    "name": "Flash 02",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_02.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_3",
+    "name": "Flash 03",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_03.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_4",
+    "name": "Flash 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_04.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_5",
+    "name": "Flash 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_05.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_6",
+    "name": "Flash 06",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_06.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_7",
+    "name": "Flash 07",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_07.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_8",
+    "name": "Flash 08",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_08.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_9",
+    "name": "Flash 09",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_09.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_09.png"
+  },
+  {
+    "category": "Flash",
+    "id": "flash_10",
+    "name": "Flash 10",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_10.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_10.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_1",
+    "name": "Love 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_01.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_2",
+    "name": "Love 02",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_02.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_3",
+    "name": "Love 03",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_03.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_4",
+    "name": "Love 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_04.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_5",
+    "name": "Love 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_05.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_6",
+    "name": "Love 06",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_06.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_7",
+    "name": "Love 07",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_07.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_8",
+    "name": "Love 08",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_08.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_9",
+    "name": "Love 09",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_09.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_09.png"
+  },
+  {
+    "category": "Love",
+    "id": "love_10",
+    "name": "Love 10",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Love/thumbnails/Love_10.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Love/luts/Love_10.png"
+  },
+  {
+    "category": "Tokyo",
+    "id": "tokyo_1",
+    "name": "Tokyo 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Tokyo/thumbnails/Tokyo_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Tokyo/luts/Tokyo_01.png"
+  },
+  {
+    "category": "Tokyo",
+    "id": "tokyo_2",
+    "name": "Tokyo 02",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Tokyo/thumbnails/Tokyo_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Tokyo/luts/Tokyo_02.png"
+  },
+  {
+    "category": "Tokyo",
+    "id": "tokyo_3",
+    "name": "Tokyo 03",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Tokyo/thumbnails/Tokyo_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Tokyo/luts/Tokyo_03.png"
+  },
+  {
+    "category": "Tokyo",
+    "id": "tokyo_4",
+    "name": "Tokyo 04",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Tokyo/thumbnails/Tokyo_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Tokyo/luts/Tokyo_04.png"
+  },
+  {
+    "category": "Tokyo",
+    "id": "tokyo_5",
+    "name": "Tokyo 05",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Tokyo/thumbnails/Tokyo_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Tokyo/luts/Tokyo_05.png"
+  },
+  {
+    "category": "Tokyo",
+    "id": "tokyo_6",
+    "name": "Tokyo 06",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Tokyo/thumbnails/Tokyo_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Tokyo/luts/Tokyo_06.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_01",
+    "name": "Black 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_01.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_02",
+    "name": "Black 02",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_02.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_03",
+    "name": "Black 03",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_03.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_04",
+    "name": "Black 04",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_04.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_05",
+    "name": "Black 05",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_05.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_06",
+    "name": "Black 06",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_06.png"
+  },
+  {
+    "category": "Black",
+    "id": "black_07",
+    "name": "Black 07",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Black/thumbnails/Black_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Black/luts/Black_07.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_01",
+    "name": "Christmas 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_01.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_02",
+    "name": "Christmas 02",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_02.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_03",
+    "name": "Christmas 03",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_03.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_04",
+    "name": "Christmas 04",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_04.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_05",
+    "name": "Christmas 05",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_05.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_06",
+    "name": "Christmas 06",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_06.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_07",
+    "name": "Christmas 07",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_07.png"
+  },
+  {
+    "category": "Christmas",
+    "id": "christmas_08",
+    "name": "Christmas 08",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Christmas/thumbnails/Christmas_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Christmas/luts/Christmas_08.png"
+  },
+  {
+    "category": "Creamy",
+    "id": "creamy_01",
+    "name": "Creamy 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Creamy/thumbnails/Creamy_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Creamy/luts/Creamy_01.png"
+  },
+  {
+    "category": "Creamy",
+    "id": "creamy_02",
+    "name": "Creamy 02",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Creamy/thumbnails/Creamy_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Creamy/luts/Creamy_02.png"
+  },
+  {
+    "category": "Creamy",
+    "id": "creamy_04",
+    "name": "Creamy 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Creamy/thumbnails/Creamy_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Creamy/luts/Creamy_04.png"
+  },
+  {
+    "category": "Creamy",
+    "id": "creamy_05",
+    "name": "Creamy 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Creamy/thumbnails/Creamy_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Creamy/luts/Creamy_05.png"
+  },
+  {
+    "category": "Korea",
+    "id": "korea_01",
+    "name": "Korea 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Korea/thumbnails/Korea_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Korea/luts/Korea_01.png"
+  },
+  {
+    "category": "Korea",
+    "id": "korea_02",
+    "name": "Korea 02",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Korea/thumbnails/Korea_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Korea/luts/Korea_02.png"
+  },
+  {
+    "category": "Korea",
+    "id": "korea_03",
+    "name": "Korea 03",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Korea/thumbnails/Korea_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Korea/luts/Korea_03.png"
+  },
+  {
+    "category": "Korea",
+    "id": "korea_04",
+    "name": "Korea 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Korea/thumbnails/Korea_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Korea/luts/Korea_04.png"
+  },
+  {
+    "category": "Korea",
+    "id": "korea_05",
+    "name": "Korea 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Korea/thumbnails/Korea_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Korea/luts/Korea_05.png"
+  },
+  {
+    "category": "Paradise",
+    "id": "paradise_01",
+    "name": "Paradise 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Paradise/thumbnails/Paradise_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Paradise/luts/Paradise_01.png"
+  },
+  {
+    "category": "Paradise",
+    "id": "paradise_02",
+    "name": "Paradise 02",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Paradise/thumbnails/Paradise_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Paradise/luts/Paradise_02.png"
+  },
+  {
+    "category": "Paradise",
+    "id": "paradise_03",
+    "name": "Paradise 03",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Paradise/thumbnails/Paradise_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Paradise/luts/Paradise_03.png"
+  },
+  {
+    "category": "Paradise",
+    "id": "paradise_04",
+    "name": "Paradise 04",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Paradise/thumbnails/Paradise_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Paradise/luts/Paradise_04.png"
+  },
+  {
+    "category": "Paradise",
+    "id": "paradise_05",
+    "name": "Paradise 05",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Paradise/thumbnails/Paradise_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Paradise/luts/Paradise_05.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_01",
+    "name": "Simple 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_01.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_02",
+    "name": "Simple 02",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_02.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_03",
+    "name": "Simple 03",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_03.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_04",
+    "name": "Simple 04",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_04.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_05",
+    "name": "Simple 05",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_05.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_06",
+    "name": "Simple 06",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_06.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_07",
+    "name": "Simple 07",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_07.png"
+  },
+  {
+    "category": "Simple",
+    "id": "simple_08",
+    "name": "Simple 08",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Simple/thumbnails/Simple_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Simple/luts/Simple_08.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_01",
+    "name": "Winter 01",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_01.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_01.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_02",
+    "name": "Winter 02",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_02.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_02.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_03",
+    "name": "Winter 03",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_03.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_03.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_04",
+    "name": "Winter 04",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_04.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_04.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_05",
+    "name": "Winter 05",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_05.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_05.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_06",
+    "name": "Winter 06",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_06.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_06.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_07",
+    "name": "Winter 07",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_07.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_07.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_08",
+    "name": "Winter 08",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_08.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_08.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_09",
+    "name": "Winter 09",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_09.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_09.png"
+  },
+  {
+    "category": "Winter",
+    "id": "winter_10",
+    "name": "Winter 10",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_10.webp",
+    "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_10.png"
+  }
+]

@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "166C26F1-206B-4EBA-8183-EE39028A72DD",
+    "name": "Chrome Dust",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:05:39.478Z",
+    "draft": {
+      "updatedAt": "2026-05-29T07:05:39.478Z",
+      "slots": [
+        {
+          "filterName": "CIPhotoEffectChrome",
+          "id": "D7BEE5F4-197F-4394-83AA-534247AC96DC",
+          "kind": "coreImage",
+          "inputs": {
+            "inputExtrapolate": {
+              "bool": {
+                "_0": true
+              }
+            }
+          }
+        },
+        {
+          "filterName": "ColorGradeFilter",
+          "id": "1C5E0F61-2DED-45AA-96CE-1948D51D1863",
+          "inputs": {
+            "Brightness": {
+              "scalar": {
+                "_0": -0.104301095
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 1
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 6718.2793
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 0.9
+              }
+            }
+          },
+          "kind": "native"
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "kind": "native",
+          "id": "A6B63430-5E85-4B55-BEC0-9C4FA6FEAEE8",
+          "inputs": {
+            "ISO": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 5
+              }
+            },
+            "Amount": {
+              "scalar": {
+                "_0": 20
+              }
+            }
+          }
+        }
+      ],
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/chrome_dust.png",
+      "id": "166C26F1-206B-4EBA-8183-EE39028A72DD",
+      "name": "Chrome Dust",
+      "createdAt": "2026-05-14T17:58:52Z"
+    }
+  },
+  {
+    "id": "76334679-C93E-4D6F-A0C8-8440460BE73A",
+    "name": "Cyan",
+    "slotCount": 4,
+    "updatedAt": "2026-05-29T07:06:12.952Z",
+    "draft": {
+      "slots": [
+        {
+          "filterName": "ColorGradeFilter",
+          "inputs": {
+            "Saturation": {
+              "scalar": {
+                "_0": 0.9408602
+              }
+            },
+            "Brightness": {
+              "scalar": {
+                "_0": 0.1408602
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 7458.0645
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": 11.505379
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.4053763
+              }
+            }
+          },
+          "kind": "native",
+          "id": "3FDD63E7-E9D0-4DA7-AB76-7D7CAFCA0E28"
+        },
+        {
+          "id": "640B9D79-1101-45D2-9B6C-1B026908AF7E",
+          "intensity": 0.47903225,
+          "kind": "lutStyle",
+          "style": {
+            "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_12.png",
+            "id": "analog_12",
+            "name": "Analog 12",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_12.webp",
+            "premium": false,
+            "category": "Analog"
+          }
+        },
+        {
+          "id": "745825FB-7551-4590-B255-678CF3ADDD2D",
+          "inputs": {
+            "Amount": {
+              "scalar": {
+                "_0": 16.075268
+              }
+            },
+            "ISO": {
+              "scalar": {
+                "_0": 31.989244
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 0
+              }
+            }
+          },
+          "kind": "native",
+          "filterName": "FilmGrainFilter"
+        },
+        {
+          "inputs": {
+            "inputRadius": {
+              "scalar": {
+                "_0": 1.9892471
+              }
+            },
+            "inputSharpness": {
+              "scalar": {
+                "_0": 1.3150537
+              }
+            }
+          },
+          "id": "6A27CFD0-7098-4391-B106-9163283EE96F",
+          "kind": "coreImage",
+          "filterName": "CISharpenLuminance"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:06:12.952Z",
+      "createdAt": "2026-05-14T17:47:00Z",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/cyan.png",
+      "id": "76334679-C93E-4D6F-A0C8-8440460BE73A",
+      "name": "Cyan"
+    }
+  },
+  {
+    "id": "9DC4E5E3-7C0D-47E5-B37D-E1B86B99F9EE",
+    "name": "FernMini",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:06:23.584Z",
+    "draft": {
+      "slots": [
+        {
+          "style": {
+            "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_07.webp",
+            "name": "Analog 07",
+            "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_07.png",
+            "id": "analog_7",
+            "category": "Analog",
+            "premium": true
+          },
+          "kind": "lutStyle",
+          "intensity": 1,
+          "id": "1410715F-64BE-492D-8ED6-7D0143C1DEB3"
+        },
+        {
+          "inputs": {
+            "inputCenter": {
+              "vector": {
+                "_0": [
+                  595.6987,
+                  539.7849
+                ]
+              }
+            },
+            "inputAmount": {
+              "scalar": {
+                "_0": -1.5053864
+              }
+            }
+          },
+          "id": "17374F4B-03E5-4A19-874F-BB7C9270747C",
+          "kind": "coreImage",
+          "filterName": "CIZoomBlur"
+        },
+        {
+          "style": {
+            "premium": true,
+            "category": "Analog",
+            "id": "analog_5",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_05.webp",
+            "name": "Analog 05",
+            "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_05.png"
+          },
+          "id": "35CCEE2B-0F75-4848-9A81-2A7A7B91CAF6",
+          "intensity": 0.07903226,
+          "kind": "lutStyle"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:06:23.584Z",
+      "createdAt": "2026-05-13T14:42:46Z",
+      "id": "9DC4E5E3-7C0D-47E5-B37D-E1B86B99F9EE",
+      "name": "FernMini",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/fernmini.png"
+    }
+  },
+  {
+    "id": "2C7F2E39-BA9C-43FE-A811-E8110F529BE1",
+    "name": "MistyCam",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:06:34.337Z",
+    "draft": {
+      "createdAt": "2026-05-12T08:58:00Z",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/mistycam.png",
+      "name": "MistyCam",
+      "id": "2C7F2E39-BA9C-43FE-A811-E8110F529BE1",
+      "slots": [
+        {
+          "id": "2B584BFC-C410-45B6-AE61-0672198D8B12",
+          "kind": "native",
+          "inputs": {
+            "Tint G": {
+              "scalar": {
+                "_0": 0.2456989
+              }
+            },
+            "Tint B": {
+              "scalar": {
+                "_0": 0.09946235
+              }
+            },
+            "Threshold": {
+              "scalar": {
+                "_0": 0.20376341
+              }
+            },
+            "Tint R": {
+              "scalar": {
+                "_0": 0.6983871
+              }
+            },
+            "Intensity": {
+              "scalar": {
+                "_0": 0.4956989
+              }
+            },
+            "Radius": {
+              "scalar": {
+                "_0": 18
+              }
+            }
+          },
+          "filterName": "HalationFilter"
+        },
+        {
+          "filterName": "PrismFilter",
+          "kind": "native",
+          "id": "79F95264-6CC2-49BC-A70E-97E260B0AB66",
+          "inputs": {
+            "Intensity": {
+              "scalar": {
+                "_0": 22.311825
+              }
+            },
+            "Style": {
+              "choice": {
+                "_0": 2
+              }
+            }
+          }
+        },
+        {
+          "filterName": "ColorGradeFilter",
+          "id": "A4BD1D9B-5B5D-4AA6-813D-707C37C3FF5E",
+          "inputs": {
+            "Tint": {
+              "scalar": {
+                "_0": -2.9032211
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.0032258
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 9212.902
+              }
+            },
+            "Brightness": {
+              "scalar": {
+                "_0": 0.0010751486
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 0.9989247
+              }
+            }
+          },
+          "kind": "native"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:06:34.337Z"
+    }
+  },
+  {
+    "id": "63ECEC0F-0C8F-4E29-A9AE-0209CD77EB9B",
+    "name": "AuraCam",
+    "slotCount": 2,
+    "updatedAt": "2026-05-29T07:06:46.784Z",
+    "draft": {
+      "createdAt": "2026-05-13T14:41:45Z",
+      "id": "63ECEC0F-0C8F-4E29-A9AE-0209CD77EB9B",
+      "name": "AuraCam",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/auracam.png",
+      "slots": [
+        {
+          "id": "4177554C-0594-4F23-9847-EE5C076D9F5A",
+          "kind": "native",
+          "inputs": {
+            "Brightness": {
+              "scalar": {
+                "_0": 0.12150538
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 1.0010751
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 5944.086
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.4505376
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": -26.774193
+              }
+            }
+          },
+          "filterName": "ColorGradeFilter"
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "kind": "native",
+          "inputs": {
+            "Amount": {
+              "scalar": {
+                "_0": 68.655914
+              }
+            },
+            "ISO": {
+              "scalar": {
+                "_0": 20
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 2
+              }
+            }
+          },
+          "id": "4E86D045-E1C1-4B95-A9EC-0AFAAC699325"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:06:46.784Z"
+    }
+  },
+  {
+    "id": "31484279-6474-4D1D-924A-A00D19A39A32",
+    "name": "NoirCam",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:06:54.905Z",
+    "draft": {
+      "createdAt": "2026-05-11T03:06:16Z",
+      "name": "NoirCam",
+      "id": "31484279-6474-4D1D-924A-A00D19A39A32",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/noircam.png",
+      "slots": [
+        {
+          "filterName": "ColorGradeFilter",
+          "id": "E2672DE1-DF76-49D7-8D99-BCEA28CE58EE",
+          "kind": "native",
+          "inputs": {
+            "Tint": {
+              "scalar": {
+                "_0": -2
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.04
+              }
+            },
+            "Brightness": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 0.046236493
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 6300
+              }
+            }
+          }
+        },
+        {
+          "filterName": "ChromaticAberrationFilter",
+          "id": "BFC4F8BD-9661-4D12-90D9-E362B07BDFF3",
+          "kind": "native",
+          "inputs": {
+            "Direction": {
+              "choice": {
+                "_0": 2
+              }
+            },
+            "Falloff": {
+              "scalar": {
+                "_0": 1.4
+              }
+            },
+            "Intensity": {
+              "scalar": {
+                "_0": 1.478493
+              }
+            }
+          }
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "inputs": {
+            "ISO": {
+              "scalar": {
+                "_0": 25
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 2
+              }
+            },
+            "Amount": {
+              "scalar": {
+                "_0": 14
+              }
+            }
+          },
+          "id": "A04DDA22-7A4F-47B8-B5E6-152C051ECC02",
+          "kind": "native"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:06:54.905Z"
+    }
+  },
+  {
+    "id": "D3796921-0F9B-4BA8-B72C-0264010C8BFD",
+    "name": "Old roll",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:07:03.079Z",
+    "draft": {
+      "updatedAt": "2026-05-29T07:07:03.079Z",
+      "slots": [
+        {
+          "style": {
+            "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_06.png",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_06.webp",
+            "id": "flash_6",
+            "name": "Flash 06",
+            "premium": false,
+            "category": "Flash"
+          },
+          "id": "0532D62A-9294-48C3-B91E-5CE83868A494",
+          "kind": "lutStyle",
+          "intensity": 0.7467742
+        },
+        {
+          "filterName": "ColorGradeFilter",
+          "kind": "native",
+          "inputs": {
+            "Brightness": {
+              "scalar": {
+                "_0": -0.15376353
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 6500
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 1
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": 0.75268555
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.1
+              }
+            }
+          },
+          "id": "C8C3D412-8EC2-4C6E-8600-4BCC17AFFDB5"
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "id": "87270069-5461-47EE-97AF-41E6492E3125",
+          "kind": "native",
+          "inputs": {
+            "Type": {
+              "choice": {
+                "_0": 5
+              }
+            },
+            "ISO": {
+              "scalar": {
+                "_0": 6.3978477
+              }
+            },
+            "Amount": {
+              "scalar": {
+                "_0": 12.204299
+              }
+            }
+          }
+        }
+      ],
+      "name": "Old roll",
+      "id": "D3796921-0F9B-4BA8-B72C-0264010C8BFD",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/old_roll.png",
+      "createdAt": "2026-05-13T14:47:11Z"
+    }
+  },
+  {
+    "id": "FEB4D16D-EE8B-4411-96D8-CB5465BE5DDB",
+    "name": "Handycam",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:07:14.802Z",
+    "draft": {
+      "slots": [
+        {
+          "kind": "native",
+          "id": "F753BB48-AEDA-4678-B86E-E385B9D50316",
+          "inputs": {
+            "Contrast": {
+              "scalar": {
+                "_0": 0.73644704
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": -0.78243256
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 0.7882635
+              }
+            },
+            "Brightness": {
+              "scalar": {
+                "_0": -0.06379241
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 6335.3296
+              }
+            }
+          },
+          "filterName": "ColorGradeFilter"
+        },
+        {
+          "id": "3E0B05C9-03FD-4B06-BE22-8395932D94DB",
+          "kind": "native",
+          "inputs": {
+            "Intensity": {
+              "scalar": {
+                "_0": 0.31007984
+              }
+            },
+            "Radius": {
+              "scalar": {
+                "_0": 18.806383
+              }
+            },
+            "Tint R": {
+              "scalar": {
+                "_0": 0.29840317
+              }
+            },
+            "Tint G": {
+              "scalar": {
+                "_0": 0.20249501
+              }
+            },
+            "Threshold": {
+              "scalar": {
+                "_0": 0.08053892
+              }
+            },
+            "Tint B": {
+              "scalar": {
+                "_0": 0
+              }
+            }
+          },
+          "filterName": "HalationFilter"
+        },
+        {
+          "inputs": {
+            "Amount": {
+              "scalar": {
+                "_0": 14.970059
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 0
+              }
+            },
+            "ISO": {
+              "scalar": {
+                "_0": 9.950099
+              }
+            }
+          },
+          "id": "606B6971-D793-40B8-9779-07EB4DE00290",
+          "kind": "native",
+          "filterName": "FilmGrainFilter"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:07:14.802Z",
+      "createdAt": "2026-05-11T06:56:57Z",
+      "id": "FEB4D16D-EE8B-4411-96D8-CB5465BE5DDB",
+      "name": "Handycam",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/handycam.png"
+    }
+  },
+  {
+    "id": "B593A65E-6A5D-4C9A-9254-2DAB9E35A196",
+    "name": "CCD Blue",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:07:49.329Z",
+    "draft": {
+      "createdAt": "2026-05-13T10:48:25Z",
+      "id": "B593A65E-6A5D-4C9A-9254-2DAB9E35A196",
+      "name": "CCD Blue",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/ccd_blue.png",
+      "slots": [
+        {
+          "intensity": 1,
+          "id": "EAE31CB7-007C-49C4-8036-1DC44BCEB701",
+          "kind": "lutStyle",
+          "style": {
+            "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_03.webp",
+            "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_03.png",
+            "id": "winter_03",
+            "name": "Winter 03",
+            "premium": true,
+            "category": "Winter"
+          }
+        },
+        {
+          "filterName": "ColorGradeFilter",
+          "id": "0EDD0F6B-3E55-47AB-97FF-DF59A1DF2146",
+          "inputs": {
+            "Contrast": {
+              "scalar": {
+                "_0": 0.84193546
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": -4.4086075
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 1.1516129
+              }
+            },
+            "Brightness": {
+              "scalar": {
+                "_0": 0.04838705
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 8043.0107
+              }
+            }
+          },
+          "kind": "native"
+        },
+        {
+          "kind": "lutStyle",
+          "id": "FD04403E-5000-4BB2-9A7D-E174CB5E120C",
+          "intensity": 0.2489247,
+          "style": {
+            "name": "Winter 03",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Winter/thumbnails/Winter_03.webp",
+            "lut_url": "https://assets.snapedit.app/filter/Winter/luts/Winter_03.png",
+            "id": "winter_03",
+            "premium": true,
+            "category": "Winter"
+          }
+        }
+      ],
+      "updatedAt": "2026-05-29T07:07:49.329Z"
+    }
+  },
+  {
+    "id": "B5349FC8-8C37-437E-93D7-031D8F4C6F9F",
+    "name": "B&W",
+    "slotCount": 1,
+    "updatedAt": "2026-05-29T07:08:00.517Z",
+    "draft": {
+      "slots": [
+        {
+          "filterName": "ColorGradeFilter",
+          "kind": "native",
+          "id": "D80264C5-2A63-48C9-A511-048E3B7BC7E6",
+          "inputs": {
+            "Brightness": {
+              "scalar": {
+                "_0": 0.100000024
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 6500
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.2419355
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": 0
+              }
+            }
+          }
+        }
+      ],
+      "updatedAt": "2026-05-29T07:08:00.517Z",
+      "createdAt": "2026-05-13T14:49:53Z",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/b_w.png",
+      "name": "B&W",
+      "id": "B5349FC8-8C37-437E-93D7-031D8F4C6F9F"
+    }
+  },
+  {
+    "id": "6B383935-0F55-4384-8440-73FDF6B4A453",
+    "name": "Kodak Gold",
+    "slotCount": 4,
+    "updatedAt": "2026-05-29T07:08:11.531Z",
+    "draft": {
+      "updatedAt": "2026-05-29T07:08:11.531Z",
+      "slots": [
+        {
+          "kind": "coreImage",
+          "id": "85054787-9BE9-4D86-A103-18677708D5F4",
+          "inputs": {
+            "inputExtrapolate": {
+              "bool": {
+                "_0": false
+              }
+            }
+          },
+          "filterName": "CIPhotoEffectChrome"
+        },
+        {
+          "filterName": "CIHighlightShadowAdjust",
+          "inputs": {
+            "inputHighlightAmount": {
+              "scalar": {
+                "_0": 0.3
+              }
+            },
+            "inputRadius": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "inputShadowAmount": {
+              "scalar": {
+                "_0": -1
+              }
+            }
+          },
+          "kind": "coreImage",
+          "id": "E327BFF7-6614-4439-8041-E5B2A80DF7E7"
+        },
+        {
+          "kind": "coreImage",
+          "inputs": {
+            "inputAmount": {
+              "scalar": {
+                "_0": -0.40322578
+              }
+            }
+          },
+          "id": "BA292373-21F7-4B45-A93B-0A2670A6A59F",
+          "filterName": "CIVibrance"
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "kind": "native",
+          "id": "B6919F78-11C8-4D82-AA4D-8C84A7F178E1",
+          "inputs": {
+            "ISO": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 1
+              }
+            },
+            "Amount": {
+              "scalar": {
+                "_0": 13.494623
+              }
+            }
+          }
+        }
+      ],
+      "id": "6B383935-0F55-4384-8440-73FDF6B4A453",
+      "name": "Kodak Gold",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/kodak_gold.png",
+      "createdAt": "2026-05-15T10:08:33Z"
+    }
+  },
+  {
+    "id": "480C7237-E33D-4EBD-818D-75DC20743513",
+    "name": "D Classic",
+    "slotCount": 2,
+    "updatedAt": "2026-05-29T07:08:19.147Z",
+    "draft": {
+      "updatedAt": "2026-05-29T07:08:19.147Z",
+      "slots": [
+        {
+          "id": "5C8699A0-90BB-41EC-B6FD-95A7A2708FE9",
+          "intensity": 1,
+          "kind": "lutStyle",
+          "style": {
+            "premium": false,
+            "category": "Flash",
+            "name": "Flash 14",
+            "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_14.png",
+            "id": "flash_14",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_14.webp"
+          }
+        },
+        {
+          "inputs": {
+            "Amount": {
+              "scalar": {
+                "_0": 64.89247
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 0
+              }
+            },
+            "ISO": {
+              "scalar": {
+                "_0": 18.333332
+              }
+            }
+          },
+          "id": "9DB79CCB-FEB3-4F11-AEE3-505E3FAFA2A5",
+          "kind": "native",
+          "filterName": "FilmGrainFilter"
+        }
+      ],
+      "id": "480C7237-E33D-4EBD-818D-75DC20743513",
+      "name": "D Classic",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/d_classic.png",
+      "createdAt": "2026-05-13T14:57:56Z"
+    }
+  },
+  {
+    "id": "653C66CB-6523-44D8-A753-E98856B8141D",
+    "name": "Cyber Shot",
+    "slotCount": 2,
+    "updatedAt": "2026-05-29T07:08:27.814Z",
+    "draft": {
+      "slots": [
+        {
+          "id": "1E9021FE-1645-401B-981B-239483B53E94",
+          "kind": "lutStyle",
+          "intensity": 0.88225806,
+          "style": {
+            "name": "Flash 01",
+            "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_01.png",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_01.webp",
+            "id": "flash_1",
+            "category": "Flash",
+            "premium": false
+          }
+        },
+        {
+          "id": "C77877EE-3CED-440D-AFAB-5EA5C9191737",
+          "inputs": {
+            "Brightness": {
+              "scalar": {
+                "_0": -0.19892478
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 5772.043
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 0.9537634
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": 1.39785
+              }
+            }
+          },
+          "kind": "native",
+          "filterName": "ColorGradeFilter"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:08:27.814Z",
+      "createdAt": "2026-05-13T10:00:15Z",
+      "name": "Cyber Shot",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/cyber_shot.png",
+      "id": "653C66CB-6523-44D8-A753-E98856B8141D"
+    }
+  },
+  {
+    "id": "DB9C2918-96BD-42B6-BC1E-821548407B0B",
+    "name": "GR F",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:08:36.895Z",
+    "draft": {
+      "slots": [
+        {
+          "filterName": "CISpotLight",
+          "inputs": {
+            "inputConcentration": {
+              "scalar": {
+                "_0": 0.6529843
+              }
+            },
+            "inputLightPointsAt": {
+              "vector": {
+                "_0": [
+                  200,
+                  200,
+                  0
+                ]
+              }
+            },
+            "inputColor": {
+              "color": {
+                "g": 1,
+                "r": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "inputLightPosition": {
+              "vector": {
+                "_0": [
+                  780.645,
+                  888.1719,
+                  832.25806
+                ]
+              }
+            },
+            "inputBrightness": {
+              "scalar": {
+                "_0": 1.0376341
+              }
+            }
+          },
+          "id": "CDA28238-32F0-4632-89D3-DF5E3CE127B6",
+          "kind": "coreImage"
+        },
+        {
+          "kind": "lutStyle",
+          "id": "3C978C7D-7198-4B7C-93BD-D9C67F45B381",
+          "intensity": 0.8973118,
+          "style": {
+            "id": "analog_1",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_01.webp",
+            "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_01.png",
+            "name": "Analog 01",
+            "premium": false,
+            "category": "Analog"
+          }
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "kind": "native",
+          "id": "572327FB-F817-4189-892E-E07060EDFF39",
+          "inputs": {
+            "ISO": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 1
+              }
+            },
+            "Amount": {
+              "scalar": {
+                "_0": 6.935484
+              }
+            }
+          }
+        }
+      ],
+      "updatedAt": "2026-05-29T07:08:36.895Z",
+      "createdAt": "2026-05-14T17:49:31Z",
+      "name": "GR F",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/gr_f.png",
+      "id": "DB9C2918-96BD-42B6-BC1E-821548407B0B"
+    }
+  },
+  {
+    "id": "47142E9E-27C6-4156-B968-FCAF32140D6E",
+    "name": "Aqua Digi",
+    "slotCount": 1,
+    "updatedAt": "2026-05-29T07:08:50.544Z",
+    "draft": {
+      "slots": [
+        {
+          "style": {
+            "lut_url": "https://assets.snapedit.app/filter/Flash/luts/Flash_01.png",
+            "name": "Flash 01",
+            "id": "flash_1",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Flash/thumbnails/Flash_01.webp",
+            "category": "Flash",
+            "premium": false
+          },
+          "kind": "lutStyle",
+          "id": "67C9A5E9-9212-403E-8E36-F443ABCE5C49",
+          "intensity": 1
+        }
+      ],
+      "updatedAt": "2026-05-29T07:08:50.544Z",
+      "createdAt": "2026-05-15T03:57:55Z",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/aqua_digi.png",
+      "name": "Aqua Digi",
+      "id": "47142E9E-27C6-4156-B968-FCAF32140D6E"
+    }
+  },
+  {
+    "id": "A5349E05-09EB-4693-831C-678D2C97EEAF",
+    "name": "CPM35",
+    "slotCount": 3,
+    "updatedAt": "2026-05-29T07:08:58.328Z",
+    "draft": {
+      "slots": [
+        {
+          "filterName": "PrismFilter",
+          "inputs": {
+            "Style": {
+              "choice": {
+                "_0": 0
+              }
+            },
+            "Intensity": {
+              "scalar": {
+                "_0": 19.946236
+              }
+            }
+          },
+          "id": "EE4E675A-2B1E-4118-BD6C-6119FC4FFA19",
+          "kind": "native"
+        },
+        {
+          "id": "AD86BE85-DA37-48C9-BD5F-962F79319209",
+          "kind": "native",
+          "inputs": {
+            "Tint": {
+              "scalar": {
+                "_0": 14.086021
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.1516129
+              }
+            },
+            "Brightness": {
+              "scalar": {
+                "_0": -0.09569901
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 7113.9785
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 1.1021506
+              }
+            }
+          },
+          "filterName": "ColorGradeFilter"
+        },
+        {
+          "kind": "native",
+          "inputs": {
+            "Amount": {
+              "scalar": {
+                "_0": 14.892469
+              }
+            },
+            "ISO": {
+              "scalar": {
+                "_0": 15.7526865
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 0
+              }
+            }
+          },
+          "id": "4DEE56D9-F63B-441B-89AA-C814B411F21C",
+          "filterName": "FilmGrainFilter"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:08:58.328Z",
+      "createdAt": "2026-05-12T08:08:38Z",
+      "id": "A5349E05-09EB-4693-831C-678D2C97EEAF",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/cpm35.png",
+      "name": "CPM35"
+    }
+  },
+  {
+    "id": "DCA105AD-9DFE-454F-A90F-DCCDA68085DA",
+    "name": "Analog G",
+    "slotCount": 1,
+    "updatedAt": "2026-05-29T07:09:08.025Z",
+    "draft": {
+      "createdAt": "2026-05-14T02:08:14Z",
+      "id": "DCA105AD-9DFE-454F-A90F-DCCDA68085DA",
+      "name": "Analog G",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/analog_g.png",
+      "slots": [
+        {
+          "intensity": 1,
+          "id": "8E0F73DC-DBBA-445A-8AB9-ADAB621BE83B",
+          "kind": "lutStyle",
+          "style": {
+            "premium": false,
+            "category": "Analog",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Analog/thumbnails/Analog_17.webp",
+            "name": "Analog 17",
+            "lut_url": "https://assets.snapedit.app/filter/Analog/luts/Analog_17.png",
+            "id": "analog_17"
+          }
+        }
+      ],
+      "updatedAt": "2026-05-29T07:09:08.025Z"
+    }
+  },
+  {
+    "id": "B8C81F1D-A5A8-4D12-963C-F1418FF77069",
+    "name": "Kodak m35",
+    "slotCount": 4,
+    "updatedAt": "2026-05-29T07:09:17.782Z",
+    "draft": {
+      "createdAt": "2026-05-13T10:17:57Z",
+      "thumbnailURL": "https://assets.snapedit.app/filter/device/thumbnails/kodak_m35.png",
+      "name": "Kodak m35",
+      "id": "B8C81F1D-A5A8-4D12-963C-F1418FF77069",
+      "slots": [
+        {
+          "style": {
+            "name": "Digital 01",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_01.webp",
+            "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_01.png",
+            "id": "digital_01",
+            "category": "Digital",
+            "premium": false
+          },
+          "kind": "lutStyle",
+          "id": "69160AFF-3CB5-4D53-9310-0C1041C0015E",
+          "intensity": 0.7983871
+        },
+        {
+          "filterName": "ColorGradeFilter",
+          "id": "362AA001-19AD-49CD-BA92-D756FE4C92D0",
+          "kind": "native",
+          "inputs": {
+            "Brightness": {
+              "scalar": {
+                "_0": -0.054838717
+              }
+            },
+            "Temperature": {
+              "scalar": {
+                "_0": 6812.9033
+              }
+            },
+            "Saturation": {
+              "scalar": {
+                "_0": 1.1
+              }
+            },
+            "Tint": {
+              "scalar": {
+                "_0": 0
+              }
+            },
+            "Contrast": {
+              "scalar": {
+                "_0": 1.1967742
+              }
+            }
+          }
+        },
+        {
+          "id": "A768D08A-844B-4165-A315-DB5227A66688",
+          "intensity": 1,
+          "kind": "lutStyle",
+          "style": {
+            "premium": false,
+            "category": "Digital",
+            "id": "digital_06",
+            "name": "Digital 06",
+            "lut_url": "https://assets.snapedit.app/filter/Digital/luts/Digital_06.png",
+            "thumbnail_url": "https://assets.snapedit.app/filter/Digital/thumbnails/Digital_06.webp"
+          }
+        },
+        {
+          "filterName": "FilmGrainFilter",
+          "kind": "native",
+          "inputs": {
+            "ISO": {
+              "scalar": {
+                "_0": 4.677419
+              }
+            },
+            "Type": {
+              "choice": {
+                "_0": 0
+              }
+            },
+            "Amount": {
+              "scalar": {
+                "_0": 17.043009
+              }
+            }
+          },
+          "id": "FFA6AF06-4E96-4C8B-AC21-DA80E574DDF3"
+        }
+      ],
+      "updatedAt": "2026-05-29T07:09:17.782Z"
+    }
+  }
+]

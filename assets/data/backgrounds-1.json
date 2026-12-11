@@ -1,0 +1,1204 @@
+{
+    "backgrounds": [
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/geri-mis-ZaCPb3xIqrg-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/geri-mis-ZaCPb3xIqrg-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/geri-mis-ZaCPb3xIqrg-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-gJILnne_HFg-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-gJILnne_HFg-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-gJILnne_HFg-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/anshuman-debashis-YI0KN2dkXXA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/anshuman-debashis-YI0KN2dkXXA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/anshuman-debashis-YI0KN2dkXXA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-EyDDczsWhmk-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-EyDDczsWhmk-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-EyDDczsWhmk-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-PquxbyQPiCI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-PquxbyQPiCI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-PquxbyQPiCI-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-rOAFxjnfRgg-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-rOAFxjnfRgg-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-rOAFxjnfRgg-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/sonny-mauricio-kIr8e-01eAw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/sonny-mauricio-kIr8e-01eAw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/sonny-mauricio-kIr8e-01eAw-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/shelter-FdBGX44aNZM-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/shelter-FdBGX44aNZM-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/shelter-FdBGX44aNZM-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-M2-_GRvWWg0-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-M2-_GRvWWg0-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-M2-_GRvWWg0-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/sam-schooler-E9aetBe2w40-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/sam-schooler-E9aetBe2w40-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/sam-schooler-E9aetBe2w40-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/greg-rosenke--_WOQGNY948-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/greg-rosenke--_WOQGNY948-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/greg-rosenke--_WOQGNY948-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 12",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-rTCQH9RntXU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-rTCQH9RntXU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-rTCQH9RntXU-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 13",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-zAqUVqtHwXw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-zAqUVqtHwXw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/chuttersnap-zAqUVqtHwXw-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 14",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-v4y57MHKi20-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-v4y57MHKi20-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/engin-akyurt-v4y57MHKi20-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 15",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/uriel-xtgONQzGgOE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/uriel-xtgONQzGgOE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/uriel-xtgONQzGgOE-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 16",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/kumiko-shimizu-lNxMcE8mvIM-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/kumiko-shimizu-lNxMcE8mvIM-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/kumiko-shimizu-lNxMcE8mvIM-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 17",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/alex-machado-80sv993lUKI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/alex-machado-80sv993lUKI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/alex-machado-80sv993lUKI-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 18",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/elisa-cano-vswUuXFOnxU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/elisa-cano-vswUuXFOnxU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/elisa-cano-vswUuXFOnxU-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 19",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/iccup-xNtwmcRP-gw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/iccup-xNtwmcRP-gw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/iccup-xNtwmcRP-gw-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 20",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/rafael-garcin-Lzg5xapRrFM-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/rafael-garcin-Lzg5xapRrFM-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/rafael-garcin-Lzg5xapRrFM-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Blue sky",
+            "name": "Blue sky 21",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Blue%20sky/shttefan-viNPa2F7fnw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Blue%20sky/shttefan-viNPa2F7fnw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Blue%20sky/shttefan-viNPa2F7fnw-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/marc-kleen-tWqr6uv1KBs-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/marc-kleen-tWqr6uv1KBs-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/marc-kleen-tWqr6uv1KBs-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-d-iLUgRsn0Y-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-d-iLUgRsn0Y-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-d-iLUgRsn0Y-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/marek-piwnicki-xjTGy_vS0eA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/marek-piwnicki-xjTGy_vS0eA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/marek-piwnicki-xjTGy_vS0eA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/kt-I_TocjDmBms-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/kt-I_TocjDmBms-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/kt-I_TocjDmBms-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/james-day-5YWf-5hyZcw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/james-day-5YWf-5hyZcw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/james-day-5YWf-5hyZcw-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-41rk1sVWRtU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-41rk1sVWRtU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-41rk1sVWRtU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/jason-blackeye-GPPAjJicemU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/jason-blackeye-GPPAjJicemU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/jason-blackeye-GPPAjJicemU-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan--nRfE_vIaik-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan--nRfE_vIaik-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan--nRfE_vIaik-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/liane-metzler-Y1ByvAGQ5iE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/liane-metzler-Y1ByvAGQ5iE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/liane-metzler-Y1ByvAGQ5iE-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-DyDCSwCcPf0-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-DyDCSwCcPf0-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/sardar-faizan-DyDCSwCcPf0-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sunny",
+            "name": "Sunny 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sunny/sanketh-hiremath-xTlciK-YPkg-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sunny/sanketh-hiremath-xTlciK-YPkg-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sunny/sanketh-hiremath-xTlciK-YPkg-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sun rise",
+            "name": "Sun rise 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20rise/slawek-k-yFJNm6sBhDk-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20rise/slawek-k-yFJNm6sBhDk-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20rise/slawek-k-yFJNm6sBhDk-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sun rise",
+            "name": "Sun rise 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20rise/jonathan-borba-3eC5n6gHwe8-unsplash%20(1)_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20rise/jonathan-borba-3eC5n6gHwe8-unsplash%20(1)_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20rise/jonathan-borba-3eC5n6gHwe8-unsplash%20(1).webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sun rise",
+            "name": "Sun rise 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20rise/zenad-nabil-U4tC-9eS03M-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20rise/zenad-nabil-U4tC-9eS03M-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20rise/zenad-nabil-U4tC-9eS03M-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sun rise",
+            "name": "Sun rise 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20rise/nic-y-c-WzazSaQF1F8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20rise/nic-y-c-WzazSaQF1F8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20rise/nic-y-c-WzazSaQF1F8-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sun set",
+            "name": "Sun set 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/diego-ph-vTitvl4O2kE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/diego-ph-vTitvl4O2kE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20set_2/diego-ph-vTitvl4O2kE-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sun set",
+            "name": "Sun set 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/hussan-amir-d2GHb5JHGrc-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/hussan-amir-d2GHb5JHGrc-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20set_2/hussan-amir-d2GHb5JHGrc-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Sun set",
+            "name": "Sun set 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/taylor-deas-melesh-n-Z-ify0rhQ-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/taylor-deas-melesh-n-Z-ify0rhQ-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20set_2/taylor-deas-melesh-n-Z-ify0rhQ-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sun set",
+            "name": "Sun set 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/cole-freeman-xuAiF14ZvG8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/cole-freeman-xuAiF14ZvG8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20set_2/cole-freeman-xuAiF14ZvG8-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Sun set",
+            "name": "Sun set 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/martin-woortman-gGdSg5Tbc80-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Sun%20set_2/martin-woortman-gGdSg5Tbc80-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Sun%20set_2/martin-woortman-gGdSg5Tbc80-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/vino-li-UqRlIU_qtLc-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/vino-li-UqRlIU_qtLc-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/vino-li-UqRlIU_qtLc-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/altinay-dinc-LluELtL5mK4-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/altinay-dinc-LluELtL5mK4-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/altinay-dinc-LluELtL5mK4-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/ganapathy-kumar-ve_uN9V8xqU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/ganapathy-kumar-ve_uN9V8xqU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/ganapathy-kumar-ve_uN9V8xqU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/alexander-andrews-yOIT88xWkbg-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/alexander-andrews-yOIT88xWkbg-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/alexander-andrews-yOIT88xWkbg-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/andres-gomez-KBXkv3ZNAGE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/andres-gomez-KBXkv3ZNAGE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/andres-gomez-KBXkv3ZNAGE-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/mahdi-soheili-XncGiwY8F2M-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/mahdi-soheili-XncGiwY8F2M-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/mahdi-soheili-XncGiwY8F2M-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/marcel-strauss-fLnoZLjwvOc-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/marcel-strauss-fLnoZLjwvOc-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/marcel-strauss-fLnoZLjwvOc-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/madhuvan-yadav-GRIRnUHkzJY-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/madhuvan-yadav-GRIRnUHkzJY-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/madhuvan-yadav-GRIRnUHkzJY-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/aron-visuals-IJnLGgqk6Uc-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/aron-visuals-IJnLGgqk6Uc-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/aron-visuals-IJnLGgqk6Uc-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/alexander-andrews-vGCErDhrc3E-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/alexander-andrews-vGCErDhrc3E-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/alexander-andrews-vGCErDhrc3E-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Moon",
+            "name": "Moon 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Moon/chuttersnap-Tojf2bZw1i0-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Moon/chuttersnap-Tojf2bZw1i0-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Moon/chuttersnap-Tojf2bZw1i0-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/chong-wei-In_dRSVXnrc-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/chong-wei-In_dRSVXnrc-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/chong-wei-In_dRSVXnrc-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/chong-wei-oMcTmNHclZI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/chong-wei-oMcTmNHclZI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/chong-wei-oMcTmNHclZI-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/florian-pinkert-uS5Tti1H6Yc-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/florian-pinkert-uS5Tti1H6Yc-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/florian-pinkert-uS5Tti1H6Yc-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/jeremy-perkins-FsK54FVNRfM-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/jeremy-perkins-FsK54FVNRfM-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/jeremy-perkins-FsK54FVNRfM-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/jack-young-xGltqb1ChYw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/jack-young-xGltqb1ChYw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/jack-young-xGltqb1ChYw-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/hubert-neufeld--XwSObCOlgI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/hubert-neufeld--XwSObCOlgI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/hubert-neufeld--XwSObCOlgI-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/adelin-preda--tOr_T4qTpQ-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/adelin-preda--tOr_T4qTpQ-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/adelin-preda--tOr_T4qTpQ-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/daniel-sessler-HEAjql9gULo-unsplash%20-%20Copy_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/daniel-sessler-HEAjql9gULo-unsplash%20-%20Copy_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/daniel-sessler-HEAjql9gULo-unsplash%20-%20Copy.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/federico-bottos-_f7mBDzXIKw-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/federico-bottos-_f7mBDzXIKw-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/federico-bottos-_f7mBDzXIKw-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/sander-dewerte--jcP3xbN88w-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/sander-dewerte--jcP3xbN88w-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/sander-dewerte--jcP3xbN88w-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/alexandre-brondino-fPiK-6tEMLY-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/alexandre-brondino-fPiK-6tEMLY-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/alexandre-brondino-fPiK-6tEMLY-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 12",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/monica-ballester-EuUo2r8LQNk-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/monica-ballester-EuUo2r8LQNk-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/monica-ballester-EuUo2r8LQNk-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 13",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/felix-rostig-tjbppvtOWcE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/felix-rostig-tjbppvtOWcE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/felix-rostig-tjbppvtOWcE-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 14",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/madhuvan-yadav-GRIRnUHkzJY-unsplash%20(1)_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/madhuvan-yadav-GRIRnUHkzJY-unsplash%20(1)_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/madhuvan-yadav-GRIRnUHkzJY-unsplash%20(1).webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 15",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/redd-f-I1_G1O6S80U-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/redd-f-I1_G1O6S80U-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/redd-f-I1_G1O6S80U-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 16",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/chong-wei-F7Yn8nPWysY-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/chong-wei-F7Yn8nPWysY-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/chong-wei-F7Yn8nPWysY-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 17",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/ashwini-chaudhary-monty-czPD6s3JQmk-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/ashwini-chaudhary-monty-czPD6s3JQmk-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/ashwini-chaudhary-monty-czPD6s3JQmk-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 18",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/gregoire-jeanneau-9sxeKzuCVoE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/gregoire-jeanneau-9sxeKzuCVoE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/gregoire-jeanneau-9sxeKzuCVoE-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 19",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/diego-ph-5LOhydOtTKU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/diego-ph-5LOhydOtTKU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/diego-ph-5LOhydOtTKU-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 20",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/chong-wei--aWyVkkLrc8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/chong-wei--aWyVkkLrc8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/chong-wei--aWyVkkLrc8-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Night",
+            "name": "Night 21",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/ivan-guerrero-dR7L9hHWvAI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/ivan-guerrero-dR7L9hHWvAI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/ivan-guerrero-dR7L9hHWvAI-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Night",
+            "name": "Night 22",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Night/johny-goerend-Oz2ZQ2j8We8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Night/johny-goerend-Oz2ZQ2j8We8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Night/johny-goerend-Oz2ZQ2j8We8-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/graham-holtshausen-fUnfEz3VLv4-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/graham-holtshausen-fUnfEz3VLv4-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/graham-holtshausen-fUnfEz3VLv4-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/aperture-vintage-tI7pPcIPhEA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/aperture-vintage-tI7pPcIPhEA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/aperture-vintage-tI7pPcIPhEA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/free-nature-stock-OQfuugXSfH0-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/free-nature-stock-OQfuugXSfH0-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/free-nature-stock-OQfuugXSfH0-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/jeremy-thomas-4dpAqfTbvKA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/jeremy-thomas-4dpAqfTbvKA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/jeremy-thomas-4dpAqfTbvKA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/jeremy-thomas-E0AHdsENmDg-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/jeremy-thomas-E0AHdsENmDg-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/jeremy-thomas-E0AHdsENmDg-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/raphael-nogueira-svbDI1Pq30s-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/raphael-nogueira-svbDI1Pq30s-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/raphael-nogueira-svbDI1Pq30s-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/aperture-vintage-Z6EpCdMcoUU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/aperture-vintage-Z6EpCdMcoUU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/aperture-vintage-Z6EpCdMcoUU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/brett-ritchie-1vKTnwLMdqs-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/brett-ritchie-1vKTnwLMdqs-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/brett-ritchie-1vKTnwLMdqs-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/felix-mittermeier-loyLE8_arLY-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/felix-mittermeier-loyLE8_arLY-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/felix-mittermeier-loyLE8_arLY-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Galaxy",
+            "name": "Galaxy 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Galaxy/ivana-cajina-asuyh-_ZX54-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Galaxy/ivana-cajina-asuyh-_ZX54-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Galaxy/ivana-cajina-asuyh-_ZX54-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Violet",
+            "name": "Violet 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Violet/les-argonautes-Z31cXPSDk-U-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Violet/les-argonautes-Z31cXPSDk-U-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Violet/les-argonautes-Z31cXPSDk-U-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Violet",
+            "name": "Violet 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Violet/aleksander-vlad-rbyAJw8tpd0-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Violet/aleksander-vlad-rbyAJw8tpd0-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Violet/aleksander-vlad-rbyAJw8tpd0-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Violet",
+            "name": "Violet 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Violet/j-lee-AQ3e76CoJB8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Violet/j-lee-AQ3e76CoJB8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Violet/j-lee-AQ3e76CoJB8-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Violet",
+            "name": "Violet 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Violet/joshua-fuller-BEeu6Oi5Wug-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Violet/joshua-fuller-BEeu6Oi5Wug-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Violet/joshua-fuller-BEeu6Oi5Wug-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Violet",
+            "name": "Violet 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Violet/andres-perez-AUrK7wuV8fE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Violet/andres-perez-AUrK7wuV8fE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Violet/andres-perez-AUrK7wuV8fE-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/eastman-childs-UT5YV-ENxyU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/eastman-childs-UT5YV-ENxyU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/eastman-childs-UT5YV-ENxyU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/chris-barbalis-2YuukJh3_Cs-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/chris-barbalis-2YuukJh3_Cs-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/chris-barbalis-2YuukJh3_Cs-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(1)_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(1)_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(1).webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/mateus-campos-felipe-x0tB8fltGqU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/mateus-campos-felipe-x0tB8fltGqU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/mateus-campos-felipe-x0tB8fltGqU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/jesse-gardner-gI8tlA6xLTE-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/jesse-gardner-gI8tlA6xLTE-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/jesse-gardner-gI8tlA6xLTE-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/lucas-ludwig-96jGvhi185I-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/lucas-ludwig-96jGvhi185I-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/lucas-ludwig-96jGvhi185I-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/mateus-campos-felipe-88D7C4c6en8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/mateus-campos-felipe-88D7C4c6en8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/mateus-campos-felipe-88D7C4c6en8-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/muizur-8pveO6znWVY-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/muizur-8pveO6znWVY-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/muizur-8pveO6znWVY-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/dieu-7-W4UZ4AcU8-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/dieu-7-W4UZ4AcU8-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/dieu-7-W4UZ4AcU8-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(2)_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(2)_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(2).webp",
+            "is_pro": true
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 12",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/look-up-look-down-photography-t02XukS9dUU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/look-up-look-down-photography-t02XukS9dUU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/look-up-look-down-photography-t02XukS9dUU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 13",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/aknazar-arysbek-SzCnzEK-OFI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/aknazar-arysbek-SzCnzEK-OFI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/aknazar-arysbek-SzCnzEK-OFI-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 14",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/jacek-smoter-MG3nNwK1tGA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/jacek-smoter-MG3nNwK1tGA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/jacek-smoter-MG3nNwK1tGA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 15",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/khongor-ganbold-sBdfF4vQFHU-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/khongor-ganbold-sBdfF4vQFHU-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/khongor-ganbold-sBdfF4vQFHU-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Rainbow",
+            "name": "Rainbow 16",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(3)_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(3)_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Rainbow/daphne-richard-99VLuQKiimQ-unsplash%20(3).webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 1",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/chutipon-pattanatitinon-LG8Mt7f7lXQ-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/chutipon-pattanatitinon-LG8Mt7f7lXQ-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/chutipon-pattanatitinon-LG8Mt7f7lXQ-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/josep-castells-5Mh8iz9vqpY-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/josep-castells-5Mh8iz9vqpY-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/josep-castells-5Mh8iz9vqpY-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/johannes-plenio-E-Zuyev2XWo-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/johannes-plenio-E-Zuyev2XWo-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/johannes-plenio-E-Zuyev2XWo-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/felix-mittermeier-L4-16dmZ-1c-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/felix-mittermeier-L4-16dmZ-1c-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/felix-mittermeier-L4-16dmZ-1c-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/luka-vovk-EngLPePzg7U-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/luka-vovk-EngLPePzg7U-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/luka-vovk-EngLPePzg7U-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/micah-tindell-AdOeV-qlAs4-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/micah-tindell-AdOeV-qlAs4-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/micah-tindell-AdOeV-qlAs4-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/egor-yakushkin-AtQoiUN_w1s-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/egor-yakushkin-AtQoiUN_w1s-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/egor-yakushkin-AtQoiUN_w1s-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/anandu-vinod-pbxwxwfI0B4-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/anandu-vinod-pbxwxwfI0B4-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/anandu-vinod-pbxwxwfI0B4-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/clayton-malquist-k-sk07-7vkA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/clayton-malquist-k-sk07-7vkA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/clayton-malquist-k-sk07-7vkA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/brandon-morgan-3qucB7U2l7I-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/brandon-morgan-3qucB7U2l7I-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/brandon-morgan-3qucB7U2l7I-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/layne-lawson-2uOcrLACf_4-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/layne-lawson-2uOcrLACf_4-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/layne-lawson-2uOcrLACf_4-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 12",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/noaa-5YryiYcFvtA-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/noaa-5YryiYcFvtA-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/noaa-5YryiYcFvtA-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 13",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/max-larochelle-uu-Jw5SunYI-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/max-larochelle-uu-Jw5SunYI-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/max-larochelle-uu-Jw5SunYI-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 14",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/johannes-plenio-2QUvkQTBh5s-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/johannes-plenio-2QUvkQTBh5s-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/johannes-plenio-2QUvkQTBh5s-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 15",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/david-moum-nbqlWhOVu6k-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/david-moum-nbqlWhOVu6k-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/david-moum-nbqlWhOVu6k-unsplash.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Storm",
+            "name": "Storm 16",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Storm/micah-tindell-1CDDeIn2zwo-unsplash_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Storm/micah-tindell-1CDDeIn2zwo-unsplash_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Storm/micah-tindell-1CDDeIn2zwo-unsplash.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 2",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/6F6D6426-C36F-483F-BD2B-E7ABBA5B309E_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/6F6D6426-C36F-483F-BD2B-E7ABBA5B309E_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/6F6D6426-C36F-483F-BD2B-E7ABBA5B309E.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 3",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/29F8FC6D-064A-402C-BC6B-27C64261D9D4_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/29F8FC6D-064A-402C-BC6B-27C64261D9D4_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/29F8FC6D-064A-402C-BC6B-27C64261D9D4.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 4",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/BA1BE962-CA60-417D-A219-34200CB10406_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/BA1BE962-CA60-417D-A219-34200CB10406_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/BA1BE962-CA60-417D-A219-34200CB10406.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 5",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/8112F2FA-09F6-484C-993C-776C9C2A6EBE_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/8112F2FA-09F6-484C-993C-776C9C2A6EBE_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/8112F2FA-09F6-484C-993C-776C9C2A6EBE.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 6",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/C16090A4-9E2C-4BC1-AC49-8C557C5782AD_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/C16090A4-9E2C-4BC1-AC49-8C557C5782AD_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/C16090A4-9E2C-4BC1-AC49-8C557C5782AD.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 7",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/949A1AB6-8D0C-435E-88CD-C87DD6F7CE7F_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/949A1AB6-8D0C-435E-88CD-C87DD6F7CE7F_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/949A1AB6-8D0C-435E-88CD-C87DD6F7CE7F.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 8",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/58EF4EE4-64B7-4224-92A3-B0D5E253AD15_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/58EF4EE4-64B7-4224-92A3-B0D5E253AD15_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/58EF4EE4-64B7-4224-92A3-B0D5E253AD15.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 9",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/233575FE-998D-408C-A16B-824F9ADDCA21_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/233575FE-998D-408C-A16B-824F9ADDCA21_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/233575FE-998D-408C-A16B-824F9ADDCA21.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 10",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/C2B29B41-3405-4EFB-A83B-88CABEC6BCBE_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/C2B29B41-3405-4EFB-A83B-88CABEC6BCBE_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/C2B29B41-3405-4EFB-A83B-88CABEC6BCBE.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 11",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/CCA522CF-87CD-4084-85B6-F1936C69BFC2_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/CCA522CF-87CD-4084-85B6-F1936C69BFC2_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/CCA522CF-87CD-4084-85B6-F1936C69BFC2.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 13",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/4BD2189F-39AB-4319-AD58-03BF14788C2B_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/4BD2189F-39AB-4319-AD58-03BF14788C2B_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/4BD2189F-39AB-4319-AD58-03BF14788C2B.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 14",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/D517AEDD-795C-4621-B265-59CB5D75B487_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/D517AEDD-795C-4621-B265-59CB5D75B487_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/D517AEDD-795C-4621-B265-59CB5D75B487.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 15",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/12D3499B-8000-4233-9F13-42D53174FE48_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/12D3499B-8000-4233-9F13-42D53174FE48_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/12D3499B-8000-4233-9F13-42D53174FE48.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 16",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/B5A59D99-2230-4F56-A64C-41C5E49B9953_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/B5A59D99-2230-4F56-A64C-41C5E49B9953_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/B5A59D99-2230-4F56-A64C-41C5E49B9953.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 17",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/24DB6106-1469-4D5C-9B03-4F8F476CFB31_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/24DB6106-1469-4D5C-9B03-4F8F476CFB31_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/24DB6106-1469-4D5C-9B03-4F8F476CFB31.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 18",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/8B4C1938-63C7-4991-AE95-A5D262B4F9B9_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/8B4C1938-63C7-4991-AE95-A5D262B4F9B9_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/8B4C1938-63C7-4991-AE95-A5D262B4F9B9.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 19",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/FB8C182A-F98D-4D7B-A39A-21BA85D3510C_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/FB8C182A-F98D-4D7B-A39A-21BA85D3510C_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/FB8C182A-F98D-4D7B-A39A-21BA85D3510C.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 20",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/29AF8D13-F9EF-4598-85C7-1A89B3C3302E_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/29AF8D13-F9EF-4598-85C7-1A89B3C3302E_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/29AF8D13-F9EF-4598-85C7-1A89B3C3302E.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 21",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/400AB56B-D651-4BE0-96E2-A00FA11B3565_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/400AB56B-D651-4BE0-96E2-A00FA11B3565_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/400AB56B-D651-4BE0-96E2-A00FA11B3565.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 22",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/93ED30EB-0F2B-4CA8-BBC4-6BDABB3AE6CF_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/93ED30EB-0F2B-4CA8-BBC4-6BDABB3AE6CF_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/93ED30EB-0F2B-4CA8-BBC4-6BDABB3AE6CF.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 24",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/55A484FC-B948-441E-81AB-C3108BCCC318_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/55A484FC-B948-441E-81AB-C3108BCCC318_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/55A484FC-B948-441E-81AB-C3108BCCC318.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 25",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/043FE28F-3369-4AC5-9B47-40AE8D4298F7_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/043FE28F-3369-4AC5-9B47-40AE8D4298F7_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/043FE28F-3369-4AC5-9B47-40AE8D4298F7.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 26",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/6A29B49A-90A0-4ADB-972E-8D7AD2663FED_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/6A29B49A-90A0-4ADB-972E-8D7AD2663FED_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/6A29B49A-90A0-4ADB-972E-8D7AD2663FED.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 27",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/D8537B55-9C5C-4D1A-9962-810B468769EF_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/D8537B55-9C5C-4D1A-9962-810B468769EF_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/D8537B55-9C5C-4D1A-9962-810B468769EF.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 29",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/D4265AB9-D25E-4CEF-A96D-C72C389FE138_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/D4265AB9-D25E-4CEF-A96D-C72C389FE138_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/D4265AB9-D25E-4CEF-A96D-C72C389FE138.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 30",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/68A73EF7-DF71-415F-896E-8A543D488CB8_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/68A73EF7-DF71-415F-896E-8A543D488CB8_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/68A73EF7-DF71-415F-896E-8A543D488CB8.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 31",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/79421B24-0F92-4D47-BD2E-91FDF34C7B52_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/79421B24-0F92-4D47-BD2E-91FDF34C7B52_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/79421B24-0F92-4D47-BD2E-91FDF34C7B52.webp",
+            "is_pro": true
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 32",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/D182270A-8C7B-4890-A50F-699AFF13F274_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/D182270A-8C7B-4890-A50F-699AFF13F274_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/D182270A-8C7B-4890-A50F-699AFF13F274.webp",
+            "is_pro": false
+        },
+        {
+            "category": "Trending",
+            "name": "Trending 33",
+            "thumbnail_url": "https://assets.snapedit.app/skywizard/Amazing/16556B66-C34A-4A22-A8D9-EAA9EDB34644_thumbnail.jpg",
+            "canvas_url": "https://assets.snapedit.app/skywizard/Amazing/16556B66-C34A-4A22-A8D9-EAA9EDB34644_canvas.jpg",
+            "url": "https://assets.snapedit.app/skywizard/Amazing/16556B66-C34A-4A22-A8D9-EAA9EDB34644.webp",
+            "is_pro": false
+        }
+    ]
+}

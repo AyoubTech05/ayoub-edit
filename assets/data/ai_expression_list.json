@@ -1,0 +1,170 @@
+[
+  {
+    "id": "admire",
+    "name": "Admire",
+    "image_name": "ai_expression_admire.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/admire.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "admire_2",
+    "name": "Admire 2",
+    "image_name": "ai_expression_admire_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/admire_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "admire_3",
+    "name": "Admire 3",
+    "image_name": "ai_expression_admire_3.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/admire_3.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "glance",
+    "name": "Glance",
+    "image_name": "ai_expression_glance.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/glance.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "glance_2",
+    "name": "Glance 2",
+    "image_name": "ai_expression_glance_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/glance_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "happy",
+    "name": "Happy",
+    "image_name": "ai_expression_happy.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/happy.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "happy_2",
+    "name": "Happy 2",
+    "image_name": "ai_expression_happy_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/happy_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "happy_3",
+    "name": "Happy 3",
+    "image_name": "ai_expression_happy_3.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/happy_3.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "sad",
+    "name": "Sad",
+    "image_name": "ai_expression_sad.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/sad.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "sad_2",
+    "name": "Sad 2",
+    "image_name": "ai_expression_sad_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/sad_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "satisfied",
+    "name": "Satisfied",
+    "image_name": "ai_expression_satisfied.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/satisfied.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "satisfied_2",
+    "name": "Satisfied 2",
+    "image_name": "ai_expression_satisfied_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/satisfied_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "satisfied_3",
+    "name": "Satisfied 3",
+    "image_name": "ai_expression_satisfied_3.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/satisfied_3.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "smile",
+    "name": "Smile",
+    "image_name": "ai_expression_smile.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/smile.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "smile_2",
+    "name": "Smile 2",
+    "image_name": "ai_expression_smile_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/smile_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "surprised",
+    "name": "Surprised",
+    "image_name": "ai_expression_surprised.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/surprised.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "surprised_2",
+    "name": "Surprised 2",
+    "image_name": "ai_expression_surprised_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/surprised_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "surprised_3",
+    "name": "Surprised 3",
+    "image_name": "ai_expression_surprised_3.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/surprised_3.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "wink",
+    "name": "Wink",
+    "image_name": "ai_expression_wink.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/wink.jpg",
+    "is_premium": true,
+    "pro_preset_previews":[]
+  },
+  {
+    "id": "wink_2",
+    "name": "Wink 2",
+    "image_name": "ai_expression_wink_2.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/wink_2.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  },
+  {
+    "id": "wink_3",
+    "name": "Wink 3",
+    "image_name": "ai_expression_wink_3.jpg",
+    "thumbnail": "https://assets.snapedit.app/faceexpression/wink_3.jpg",
+    "is_premium": false,
+    "pro_preset_previews": []
+  }
+]

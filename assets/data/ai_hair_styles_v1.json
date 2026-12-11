@@ -1,0 +1,292 @@
+{
+    "styles": [
+        {
+            "name": "Fix stray hair",
+            "style_id": "flyaway_hair_removal",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Stray_hair_fixing.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/stray_hair_before.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/stray_hair_after.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Fix hair part",
+            "style_id": "hair_part_fixing",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/hair_part_fixing.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/hair_part_fixing.png",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/hair_part_fixing_result.png"
+                }
+            ]
+        },
+        {
+            "name": "Soft",
+            "style_id": "soft",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Soft.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Soft.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Wavy 1",
+            "style_id": "wavy",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Wavy.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Wavy.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Wavy 2",
+            "style_id": "k_wavy",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Kor_wavy.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Wavy.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Bobcut",
+            "style_id": "bobcut",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Bobcut.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Bobcut.png"
+                }
+            ]
+        },
+        {
+            "name": "C shaped",
+            "style_id": "bobcut_with_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/C_shaped.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Cshaped.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Bangs",
+            "style_id": "bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Bangs.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Bangs.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Straight",
+            "style_id": "straight",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Straight.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Straight.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Long",
+            "style_id": "long",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Long.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Straight.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Braided",
+            "style_id": "braided",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Braided.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-hair_Braided.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Bendy Bob",
+            "style_id": "bendy_bob",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Bendy_bob.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Bend_wave_bob.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Curly Bob",
+            "style_id": "curly_bob",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Curly_bob.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Curly_bob.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Curls",
+            "style_id": "curls",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Curly.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Curls.jpg"
+                }
+            ]
+        },
+        {
+            "name": "French Bob",
+            "style_id": "french_bob",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/French_bob.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Wavy_french_bob.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Flippy Bob",
+            "style_id": "flippy_bob",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Flippy_bob.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Flippy_bob.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Air",
+            "style_id": "air_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Air_bang.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Air_bang.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Air (denser)",
+            "style_id": "air_denser_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Air_denser_bang.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Air_denser_bang.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Wispy",
+            "style_id": "wispy_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Wispy_bang.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Wispy_bang.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Full Blunt",
+            "style_id": "full_blunt_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Full_blunt_bang.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Full_blunt_bang.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Light Blunt",
+            "style_id": "light_blunt_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Light_blunt_bang.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Light_blunt_bang.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Choppy",
+            "style_id": "choppy_bang",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Choppy_bang.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Choppy_bang.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Left sweep",
+            "style_id": "side_swept_bang_left",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Side_swept_bang_left.png",
+            "premium": true,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Side_swept_bang_left.jpg"
+                }
+            ]
+        },
+        {
+            "name": "Right sweep",
+            "style_id": "side_swept_bang_right",
+            "thumbnail_url": "https://assets.snapedit.app/hairstyle/Side_swept_bang_right.png",
+            "premium": false,
+            "pro_preset_previews": [
+                {
+                    "image_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Original.jpg",
+                    "result_url": "https://assets.snapedit.app/hairstyle/pro_preset_previews/AI-Hair_Side_swept_bang_right.jpg"
+                }
+            ]
+        }
+    ]
+}

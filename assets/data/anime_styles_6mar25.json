@@ -1,0 +1,1259 @@
+[
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "christmas2025_hold-gift",
+    "name": "Anime: Christmas Hold Gift",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/christmas2025_hold-gift.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "christmas2025_village",
+    "name": "Anime: Christmas Village",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/christmas2025_village.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "christmas2025_snowman",
+    "name": "Anime: Christmas Snowman",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/christmas2025_snowman.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_santaclaus",
+    "name": "Anime: Santa Claus",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_santaclaus.jpg"
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "illustration_lovelyreindeer",
+    "name": "Illustration: Lovely Reindeer",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration_lovelyreindeer.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "christmas2025_cartoon_cozy-living-room",
+    "name": "Cartoon: Christmas Cozy Room",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/christmas2025_cartoon_cozy-living-room.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_christmascrystalball",
+    "name": "Cartoon: Christmas Crystal Ball",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_christmascrystalball.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_holynight",
+    "name": "Anime: Holy Night",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_holynight.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_newyearfirework",
+    "name": "Anime: New Year Firework",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_newyearfirework.jpg"
+  },
+
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_jackolanternwitch",
+    "name": "Anime: Jack O'Lantern Witch",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_jackolanternwitch.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_bonewitch",
+    "name": "Anime: Bone Witch",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_bonewitch.jpg"
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "illustration_halloweenadventure",
+    "name": "Illustration: Halloween Adventure",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration_halloweenadventure.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_horrorween",
+    "name": "Anime: Horrorween",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_horrorween.jpg"
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "fiction_witchcraft",
+    "name": "Fiction: Witchcraft",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/fiction_witchcraft.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Fiction_Witchcraft.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/fiction_witchcraft_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/fiction_witchcraft_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Toy Figurine",
+    "has_v2": true,
+    "id": "figurine_hero1",
+    "name": "Toy: American Hero",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/figurine_hero1.jpg"
+  },
+  {
+    "category": "Toy Figurine",
+    "has_v2": true,
+    "id": "figurine_hero2",
+    "name": "Toy: Iron Suit",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/figurine_hero2.jpg"
+  },
+  {
+    "category": "Toy Figurine",
+    "has_v2": true,
+    "id": "figurine_hero3",
+    "name": "Toy: Spider Hero",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/figurine_hero3.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Toy_Spider_Hero.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/figurine_hero3_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/figurine_hero3_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Art",
+    "has_v2": true,
+    "id": "art_mid_autumn_moonlady",
+    "name": "Art: Mid-Autumn Moon Lady",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/art_mid_autumn_moonlady.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": true,
+    "id": "art_mid_autumn_moonboy",
+    "name": "Art: Mid-Autumn Moon Boy",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/art_mid_autumn_moonboy.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": true,
+    "id": "art_mid_autumn_haltertop",
+    "name": "Art: Mid-Autumn Halter Top",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/art_mid_autumn_haltertop.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_moontale",
+    "name": "Cartoon: Moon Tale",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_moontale.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_moontale",
+    "name": "Anime: Moon Tale",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_moontale.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_mooncake",
+    "name": "Cartoon: Moon Cake",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_mooncake.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_liondance",
+    "name": "Anime: Lion Dance",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_liondance.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_starlantern",
+    "name": "Anime: Star Lantern",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_starlantern.jpg"
+  },
+  {
+    "category": "Anime",
+    "id": "anime_vietnam_stamp",
+    "name": "Anime: Vietnam Stamp",
+    "has_v2": true,
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_vietnam_stamp.jpg"
+  },
+  {
+    "category": "Anime",
+    "id": "anime_national_day",
+    "name": "Anime: National Day",
+    "has_v2": true,
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_national_day.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "id": "cartoon_national_day",
+    "name": "Cartoon: National Day",
+    "has_v2": true,
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_national_day.jpg"
+  },
+  {
+    "category": "Anime",
+    "id": "anime_vietnam_liberation_parade",
+    "name": "Anime: Vietnam Liberation Parade",
+    "has_v2": true,
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_vietnam_liberation_parade.jpg"
+  },
+  {
+    "category": "Anime",
+    "id": "anime_vietnam_soldier_avatar",
+    "name": "Anime: Vietnam Soldier Avatar",
+    "premium": false,
+    "has_v2": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_vietnam_soldier_avatar.jpg"
+  },
+  {
+    "category": "Anime",
+    "id": "anime_vietnam_chibi_soldier",
+    "name": "Anime: Vietnam Chibi Soldier",
+    "premium": false,
+    "has_v2": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_vietnam_chibi_soldier.jpg"
+  },
+  {
+      "category": "Anime",
+      "id": "anime_vietnam_chibi_navy",
+      "name": "Anime: Vietnam Chibi Navy",
+      "premium": false,
+      "has_v2": true,
+      "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_vietnam_chibi_navy.jpg"
+  },
+  {
+      "category": "Anime",
+      "has_v2": true,
+      "id": "anime_songkran",
+      "name": "Anime: Songkran",
+      "premium": false,
+      "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_songkran.jpg"
+  },
+  {
+      "category": "Cartoon",
+      "has_v2": true,
+      "id": "cartoon_water_gun",
+      "name": "Cartoon: Water Gun",
+      "premium": false,
+      "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_water_gun.jpg"
+  },
+  {
+      "category": "Anime",
+      "has_v2": true,
+      "id": "anime_songkran_elephant",
+      "name": "Anime: Songkran Elephant",
+      "premium": true,
+      "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_songkran_elephant.jpg",
+      "pro_preset_previews": [
+          {
+          "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+          "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Anime_Songkran_Elephant.jpg"
+          },
+          {
+          "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+          "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_songkran_elephant_02.png"
+          },
+          {
+          "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+          "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_songkran_elephant_03.png"
+          }
+      ]
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "illustration_newsnakeyear",
+    "name": "Illustration: New Snake Year",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration_newsnakeyear.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_modernflowermarket",
+    "name": "Anime: Modern Flower Market",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_modernflowermarket.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_traditionalflowermarket",
+    "name": "Anime: Traditional Flower Market",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_traditionalflowermarket.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_todragongate",
+    "name": "Anime: To Dragon Gate",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_todragongate.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_1980s",
+    "name": "Anime 1980s",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_1980s.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Anime_1980s.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_1980s_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_1980s_03.png"
+      }
+    ]
+  },
+  {
+    "category": "General",
+    "has_v2": true,
+    "id": "general_crescentmoon",
+    "name": "General: Crescent Moon",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/general_crescentmoon.jpg"
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "illustration_study",
+    "name": "Illustration: Study",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration_study.jpg"
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "illustration_work",
+    "name": "Illustration: Work",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration_work.jpg"
+  },
+  {
+    "category": "General",
+    "has_v2": true,
+    "id": "general_underwater",
+    "name": "General: Underwater",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/general_underwater.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Underwater.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/general_underwater_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/general_underwater_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_shine_light",
+    "name": "Special Effect: Shine Light",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_shine_light.jpg"
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "illustration_guitarist",
+    "name": "Illustration: Guitarist",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration_guitarist.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Illustration_Guitarist.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/illustration_guitarist_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/illustration_guitarist_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Illustration",
+    "has_v2": true,
+    "id": "general_petfie",
+    "name": "Illustration: Petfie",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/general_petfie.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_magic_kid",
+    "name": "Cartoon: Magic Kid",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_magic_kid.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Cartoon_Magic_Kid.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/cartoon_magic_kid_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/cartoon_magic_kid_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Toy Figurine",
+    "has_v2": true,
+    "id": "toy_cute_mecha",
+    "name": "Toy: Cute Mecha",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/toy_cute_mecha.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_lantern_festival",
+    "name": "Cartoon: Lantern Festival",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_lantern_festival.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Cartoon_Lantern_Festival.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/cartoon_lantern_festival_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/cartoon_lantern_festival_03.png"
+      }
+    ]
+  },
+  {
+    "category": "New Year's",
+    "has_v2": true,
+    "id": "anime_dragonadventure",
+    "name": "Anime: Dragon Adventure",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_dragonadventure.jpg"
+  },
+  {
+    "category": "New Year's",
+    "has_v2": true,
+    "id": "cartoon_kids_newyear",
+    "name": "Cartoon: Kids New Year",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_kids_newyear.jpg"
+  },
+  {
+    "category": "New Year's",
+    "has_v2": true,
+    "id": "cartoon_flower_market",
+    "name": "Cartoon: Flower Market",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_flower_market.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Cartoon_Flower_Market.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/cartoon_flower_market_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/cartoon_flower_market_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Valentine",
+    "has_v2": true,
+    "id": "valentine_cupid_angel",
+    "name": "Valentine: Cupid Angel",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/valentine_cupid_angel.jpg"
+  },
+  {
+    "category": "Valentine",
+    "has_v2": true,
+    "id": "valentine_roboheart",
+    "name": "Valentine: RoboHeart",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/valentine_roboheart.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_kids_forest",
+    "name": "Cartoon: Kids in Forest",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_kids_forest.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": true,
+    "id": "cartoon_kids_desert",
+    "name": "Cartoon: Kids in Desert",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon_kids_desert.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Cartoon_Kids_in_Desert.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/cartoon_kids_desert_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/cartoon_kids_desert_03.png"
+      }
+    ]
+  },
+  {
+    "category": "General",
+    "has_v2": true,
+    "id": "general_enchanting",
+    "name": "General: Enchanting",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/general_enchanting.jpg"
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_night_butterfly",
+    "name": "Special Effect: Night Butterfly",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_night_butterfly.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Special_Effect_Night_Butterfly.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/special_effect_night_butterfly_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/special_effect_night_butterfly_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_aurora_fox",
+    "name": "Special Effect: Aurora Fox",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_aurora_fox.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_folktale",
+    "name": "Anime: Folktale",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_folktale.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Anime_Folktale.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_folktale_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_folktale_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_retro",
+    "name": "Anime: Retro",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_retro.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_attractive",
+    "name": "Anime: Attractive",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_attractive.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_chibi",
+    "name": "Anime: Chibi",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_chibi.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Anime_Chibi.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_chibi_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_chibi_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "vintage_western",
+    "name": "Vintage Western",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/vintage_western.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "circular",
+    "name": "Circular",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/circular.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "polygon",
+    "name": "Polygon",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/polygon.jpg"
+  },
+  {
+    "category": "General",
+    "has_v2": false,
+    "id": "countryside",
+    "name": "Coutryside",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/countryside.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Coutryside.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/countryside_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/countryside_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Painting",
+    "has_v2": true,
+    "id": "ink_painting",
+    "name": "Painting: Ink",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/ink_painting.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Painting_Ink.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/ink_painting_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/ink_painting_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Painting",
+    "has_v2": true,
+    "id": "night_painting",
+    "name": "Painting: Night",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/night_painting.jpg"
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_explosion",
+    "name": "Special Effect: Explosion",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_explosion.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Special_Effect_Explosion.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/special_effect_explosion_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/special_effect_explosion_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_fire",
+    "name": "Special Effect: Fire",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_fire.jpg"
+  },
+  {
+    "category": "General",
+    "has_v2": true,
+    "id": "village_nightfall",
+    "name": "General: Village Nightfall",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/village_nightfall.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/General_Village_Nightfall.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/village_nightfall_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/village_nightfall_03.png"
+      }
+    ]
+  },
+  {
+    "category": "General",
+    "has_v2": true,
+    "id": "old_newspaper",
+    "name": "Old Newspaper",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/old_newspaper.jpg"
+  },
+  {
+    "category": "Painting",
+    "has_v2": true,
+    "id": "watercolor_painting",
+    "name": "Painting: Watercolor",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/watercolor_painting.jpg"
+  },
+  {
+    "category": "Painting",
+    "has_v2": true,
+    "id": "nature_painting",
+    "name": "Painting: Nature",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/nature_painting.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Painting_Nature.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/nature_painting_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/nature_painting_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "mecha",
+    "name": "Fiction: Mecha",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/mecha_new.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Fiction_Mecha.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/mecha_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/mecha_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_jellyfish",
+    "name": "Special Effect: Jellyfish",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_jellyfish.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": true,
+    "id": "art_chinese_ancient",
+    "name": "Art: Chinese Ancient",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/art_chinese_ancient.jpg"
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "fiction_fairy",
+    "name": "Fiction: Fairy",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/fiction_fairy.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Fiction_Fairy.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/fiction_fairy_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/fiction_fairy_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Painting",
+    "has_v2": true,
+    "id": "impasto_painting",
+    "name": "Painting: Impasto",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/impasto_painting.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": true,
+    "id": "art_vibrant",
+    "name": "Art: Vibrant",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/art_vibrant.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Art_Vibrant.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/art_vibrant_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/art_vibrant_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": true,
+    "id": "special_effect_neon_light",
+    "name": "Special Effect: Neon Light",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/special_effect_neon_light.jpg"
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "fiction_celestia",
+    "name": "Fiction: Celestia",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/fiction_celestia.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_plain",
+    "name": "Anime: Plain",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_plain.jpg"
+  },
+  {
+    "category": "Movie",
+    "has_v2": true,
+    "id": "movie_star_wars",
+    "name": "Movie: Star Wars",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/movie_star_wars.jpg"
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "fiction_space_demon",
+    "name": "Fiction: Space Demon",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/fiction_space_demon.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Fiction_Space_Demon.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/fiction_space_demon_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/fiction_space_demon_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "fiction_heavenly_entity",
+    "name": "Fiction: Heavenly Entity",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/fiction_heavenly_entity.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_elegance",
+    "name": "Anime: Elegance",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_elegance.jpg"
+  },
+  {
+    "category": "Movie",
+    "has_v2": true,
+    "id": "movie_death_squad",
+    "name": "Movie: Death Squad",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/movie_death_squad.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Movie_Death_Squad.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/movie_death_squad_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/movie_death_squad_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Fiction",
+    "has_v2": true,
+    "id": "elf",
+    "name": "Fiction: Elf",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/elf_new.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": true,
+    "id": "art_chinese",
+    "name": "Art: Chinese",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/art_chinese.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": true,
+    "id": "anime_comic",
+    "name": "Anime: Comic",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_comic.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Anime_Comic.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_comic_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_comic_03.png"
+      }
+    ]
+  },
+  {
+    "category": "General",
+    "has_v2": false,
+    "id": "new_dragon_year",
+    "name": "New Dragon Year",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/new_dragon_year.jpg"
+  },
+  {
+    "category": "General",
+    "has_v2": false,
+    "id": "tet_flower_market",
+    "name": "Tet Flower Market",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/tet_flower_market.jpg"
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_simple",
+    "name": "Anime Simple",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_simple.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Anime_Simple.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_simple_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_simple_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Anime",
+    "has_v2": false,
+    "id": "anime_cute",
+    "name": "Anime Cute",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/anime_cute.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": false,
+    "id": "cute_cartoon",
+    "name": "Cute Cartoon",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cute_cartoon.jpg"
+  },
+  {
+    "category": "General",
+    "has_v2": false,
+    "id": "3d",
+    "name": "3D",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/3d.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "artistry",
+    "name": "Artistry",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/artistry.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Artistry.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/artistry_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/artistry_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "illustration",
+    "name": "Illustration",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/illustration.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "oil_painting",
+    "name": "Oil Painting",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/oil_painting.jpg"
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": false,
+    "id": "lego",
+    "name": "Lego",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/lego.jpg"
+  },
+  {
+    "category": "Cartoon",
+    "has_v2": false,
+    "id": "cartoon",
+    "name": "Cartoon",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/cartoon.jpg"
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "whimsy",
+    "name": "Whimsy",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/whimsy.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Whimsy.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/whimsy_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/whimsy_03.png"
+      }
+    ]
+  },
+  {
+    "category": "Art",
+    "has_v2": false,
+    "id": "pixel_art",
+    "name": "Pixel Art",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/pixel_art.jpg"
+  },
+  {
+    "category": "Special Effect",
+    "has_v2": false,
+    "id": "minecraft",
+    "name": "Minecraft",
+    "premium": false,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/minecraft.jpg"
+  },
+  {
+    "category": "Clothes",
+    "has_v2": false,
+    "id": "musketeer",
+    "name": "Musketeer",
+    "premium": true,
+    "thumbnail_url": "https://assets.snapedit.app/fairyai/musketeer.jpg",
+    "pro_preset_previews": [
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Original.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/pro_preset_previews/Musketeer.jpg"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/anime_demo_02.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_02/musketeer_02.png"
+      },
+      {
+        "image_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/anime_demo_03.jpg",
+        "result_url": "https://assets.snapedit.app/fairyai/Pro_Demo_03/musketeer_03.png"
+      }
+    ]
+  }
+]
