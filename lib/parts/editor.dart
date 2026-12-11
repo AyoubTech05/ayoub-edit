@@ -678,7 +678,7 @@ class _EditorScreenState extends State<EditorScreen> {
       _gradeFor = -1;
       _thumbs.clear();
     });
-    _makeThumbs();
+    _buildThumbs();
   }
 
   Widget _categoryBar(VTheme t) {
