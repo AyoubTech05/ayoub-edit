@@ -111,6 +111,11 @@ const Map<String, String> _ar = <String, String>{
   'Warm': 'دافئ',
   'Moody': 'داكن',
   'B&W': 'أبيض وأسود',
+  'Cinema': 'سينمائي',
+  'Matte': 'مطفأ',
+  'Clarity': 'الوضوح',
+  'Fade': 'البهتان',
+  'All': 'الكل',
   'Loading photo': 'جارٍ تحميل الصورة',
   'Getting ready...': 'جارٍ التحضير...',
 

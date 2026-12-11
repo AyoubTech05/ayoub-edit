@@ -44,11 +44,22 @@ class HomeScreen extends StatefulWidget {
   State<HomeScreen> createState() => _HomeScreenState();
 }
 
-class _HomeScreenState extends State<HomeScreen> {
+class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateMixin {
   List<Map<String, dynamic>> _photos = const <Map<String, dynamic>>[];
   List<Map<String, dynamic>> _effects = const <Map<String, dynamic>>[];
   List<Map<String, dynamic>> _hair = const <Map<String, dynamic>>[];
   List<Map<String, dynamic>> _packs = const <Map<String, dynamic>>[];
+
+  late final AnimationController _enterCtrl = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 780),
+  )..forward();
+
+  @override
+  void dispose() {
+    _enterCtrl.dispose();
+    super.dispose();
+  }
 
   @override
   void initState() {
@@ -204,6 +215,26 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
+  Widget _stagger(int index, Widget child) {
+    final double start = (index * 0.08).clamp(0.0, 0.55);
+    final double end = (start + 0.45).clamp(0.0, 1.0);
+    final Animation<double> anim = CurvedAnimation(
+      parent: _enterCtrl,
+      curve: Interval(start, end, curve: Curves.easeOutCubic),
+    );
+    return AnimatedBuilder(
+      animation: anim,
+      builder: (BuildContext c, Widget? w) => Opacity(
+        opacity: anim.value,
+        child: Transform.translate(
+          offset: Offset(0, 18 * (1 - anim.value)),
+          child: w,
+        ),
+      ),
+      child: child,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final VTheme t = themeFor(widget.variant);
@@ -211,21 +242,23 @@ class _HomeScreenState extends State<HomeScreen> {
       child: ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 26),
         children: <Widget>[
-          _header(t),
+          _stagger(0, _header(t)),
           const SizedBox(height: 10),
-          AyoubBanner(theme: t, onOpen: () => _openStudioSheet(t)),
+          _stagger(1, AyoubBanner(theme: t, onOpen: () => _openStudioSheet(t))),
           const SizedBox(height: 12),
-          _banner(t),
+          _stagger(2, _banner(t)),
+          const SizedBox(height: 12),
+          _stagger(3, _quickPills(t)),
           const SizedBox(height: 14),
-          _bigRow(t),
+          _stagger(4, _bigRow(t)),
           const SizedBox(height: 14),
-          _grid(t),
-          _rail(t, tr('Spotlight'), _spotlightCards()),
+          _stagger(5, _grid(t)),
+          _stagger(6, _rail(t, tr('Spotlight'), _spotlightCards())),
           _rail(t, tr('Photo looks'), _effectCards()),
           _rail(t, tr('Creative editing'), _creativeCards()),
           _rail(t, tr('Sticker packs'), _packCards()),
           _rail(t, tr('Portrait touch-ups'), _millionsCards()),
-          const SizedBox(height: 16),
+          const SizedBox(height: 18),
           _actions(t),
         ],
       ),
@@ -233,6 +266,46 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       backgroundColor: t.bg,
       body: t.glass ? Container(decoration: kGlassBackdrop, child: body) : body,
+    );
+  }
+
+  Widget _quickPills(VTheme t) {
+    final List<(String, IconData, VoidCallback)> pills = <(String, IconData, VoidCallback)>[
+      (tr('Filters'), Icons.filter_vintage_outlined, () => _open(EditorScreen(variant: widget.variant, category: 'Analog'))),
+      (tr('Cutout Background'), Icons.content_cut_outlined, () => _open(SegToolScreen(variant: widget.variant))),
+      (tr('AI Sky'), Icons.cloud_outlined, () => _open(AiSkyScreen(variant: widget.variant))),
+      (tr('Collage'), Icons.grid_view_outlined, () => _open(const CollageScreen())),
+    ];
+    return SizedBox(
+      height: 38,
+      child: ListView.separated(
+        scrollDirection: Axis.horizontal,
+        itemCount: pills.length,
+        separatorBuilder: (_, __) => const SizedBox(width: 8),
+        itemBuilder: (BuildContext c, int i) {
+          final (String label, IconData icon, VoidCallback onTap) = pills[i];
+          return _PressableScale(
+            onTap: onTap,
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 14),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: t.surface,
+                borderRadius: BorderRadius.circular(t.variant == Variant.brutal ? 0 : 99),
+                border: Border.all(color: t.border, width: t.borderWidth == 0 ? 1 : t.borderWidth),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  Icon(icon, size: 15, color: t.accent),
+                  const SizedBox(width: 6),
+                  Text(label, style: labelStyle(t, size: 12)),
+                ],
+              ),
+            ),
+          );
+        },
+      ),
     );
   }
 
@@ -564,20 +637,35 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Widget _bigTile(VTheme t, FeatureSpec f) {
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
+    final Color ic = f.status == FeatureStatus.needsModel ? t.muted : t.accent;
+    return _PressableScale(
       onTap: () => _openFeature(f),
       child: Container(
-        height: 116,
-        padding: const EdgeInsets.all(12),
+        height: 120,
+        padding: const EdgeInsets.all(13),
         decoration: cardDecoration(t),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
-            Icon(f.icon, size: 26, color: f.status == FeatureStatus.needsModel ? t.muted : t.accent),
+            Row(
+              children: <Widget>[
+                Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(
+                    color: ic.withValues(alpha: 0.14),
+                    borderRadius: BorderRadius.circular(t.variant == Variant.brutal ? 0 : 12),
+                    border: Border.all(color: ic.withValues(alpha: 0.28)),
+                  ),
+                  child: Icon(f.icon, size: 22, color: ic),
+                ),
+                const Spacer(),
+                Icon(Icons.arrow_outward_rounded, size: 15, color: t.muted),
+              ],
+            ),
             const Spacer(),
             Text(tr(f.label), maxLines: 2, overflow: TextOverflow.ellipsis, style: labelStyle(t, size: 14)),
-            const SizedBox(height: 6),
+            const SizedBox(height: 4),
             if (f.status != FeatureStatus.works) statusChip(t, f.status),
           ],
         ),
@@ -593,20 +681,29 @@ class _HomeScreenState extends State<HomeScreen> {
         kSmallFeatures.where((FeatureSpec f) => f.key != 'All tools').toList();
     final List<FeatureSpec> rest =
         kSmallFeatures.where((FeatureSpec f) => f.key == 'All tools').toList();
-    Widget tile(FeatureSpec f) => GestureDetector(
-          behavior: HitTestBehavior.opaque,
+    Widget tile(FeatureSpec f) {
+      final Color ic = f.status == FeatureStatus.needsModel ? t.muted : t.accent;
+      return _PressableScale(
           onTap: () => _openFeature(f),
           child: Container(
-            constraints: const BoxConstraints(minHeight: 104),
+            constraints: const BoxConstraints(minHeight: 106),
             padding: const EdgeInsets.fromLTRB(10, 12, 10, 10),
             decoration: cardDecoration(t),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                Icon(f.icon, size: 24, color: f.status == FeatureStatus.needsModel ? t.muted : t.accent),
-                const SizedBox(height: 14),
-                Text(tr(f.label), maxLines: 2, overflow: TextOverflow.ellipsis, style: labelStyle(t, size: 14)),
+                Container(
+                  width: 34,
+                  height: 34,
+                  decoration: BoxDecoration(
+                    color: ic.withValues(alpha: 0.12),
+                    borderRadius: BorderRadius.circular(t.variant == Variant.brutal ? 0 : 10),
+                  ),
+                  child: Icon(f.icon, size: 20, color: ic),
+                ),
+                const SizedBox(height: 12),
+                Text(tr(f.label), maxLines: 2, overflow: TextOverflow.ellipsis, style: labelStyle(t, size: 13.5)),
                 if (f.status != FeatureStatus.works) ...<Widget>[
                   const SizedBox(height: 4),
                   statusChip(t, f.status),
@@ -615,6 +712,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
         );
+    }
     Widget wide(FeatureSpec f) => GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: () => _openFeature(f),
@@ -924,6 +1022,37 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ),
       ],
+    );
+  }
+}
+
+/// Tactile press-scale wrapper for cards, pills, and action tiles.
+class _PressableScale extends StatefulWidget {
+  final VoidCallback onTap;
+  final Widget child;
+  const _PressableScale({required this.onTap, required this.child});
+
+  @override
+  State<_PressableScale> createState() => _PressableScaleState();
+}
+
+class _PressableScaleState extends State<_PressableScale> {
+  bool _down = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTapDown: (_) => setState(() => _down = true),
+      onTapUp: (_) => setState(() => _down = false),
+      onTapCancel: () => setState(() => _down = false),
+      onTap: widget.onTap,
+      child: AnimatedScale(
+        scale: _down ? 0.96 : 1.0,
+        duration: const Duration(milliseconds: 110),
+        curve: Curves.easeOut,
+        child: widget.child,
+      ),
     );
   }
 }

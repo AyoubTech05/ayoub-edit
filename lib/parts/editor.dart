@@ -37,6 +37,9 @@ class EditorScreen extends StatefulWidget {
 }
 
 class _EditorScreenState extends State<EditorScreen> {
+  List<FilterItem> _allFilters = const <FilterItem>[];
+  List<String> _categories = const <String>[];
+  late String _activeCategory = widget.category;
   List<FilterItem> _filters = const <FilterItem>[];
   // 0 = Original, i + 1 = _filters[i]
   int _selected = 0;
@@ -97,11 +100,16 @@ class _EditorScreenState extends State<EditorScreen> {
 
   Future<void> _load([PhotoRef? picked]) async {
     final dynamic j = await loadJson(widget.filterFile);
-    final List<FilterItem> all = asList(j).map(FilterItem.from).toList();
-    final List<FilterItem> mine = all
-        .where((FilterItem f) =>
-            f.category == widget.category && !kHiddenFilterIds.contains(f.id))
+    final List<FilterItem> all = asList(j)
+        .map(FilterItem.from)
+        .where((FilterItem f) => !kHiddenFilterIds.contains(f.id))
         .toList();
+    final List<String> cats = <String>[
+      for (final FilterItem f in all)
+        if (f.category.isNotEmpty) f.category,
+    ].toSet().toList();
+    final List<FilterItem> mine =
+        all.where((FilterItem f) => f.category == _activeCategory).toList();
     final List<FilterItem> list = mine.isEmpty ? all : mine;
     final PhotoRef photo = picked ?? await defaultPhoto();
     // A pass for the previous photo may still be running; its result must not
@@ -113,6 +121,8 @@ class _EditorScreenState extends State<EditorScreen> {
       final ui.Image preview = await scaleToLongSide(full, kFilterPreviewSide);
       if (!mounted) return;
       setState(() {
+        _allFilters = all;
+        _categories = cats;
         _filters = list;
         _full = full;
         _preview = preview;
@@ -407,6 +417,7 @@ class _EditorScreenState extends State<EditorScreen> {
         // large font never overflows and a tall one gets a bigger photo.
         Expanded(child: _photoArea(t)),
         _strengthRow(t),
+        if (_categories.length > 1) _categoryBar(t),
         _strip(t),
         _toolBar(t),
       ],
@@ -442,7 +453,7 @@ class _EditorScreenState extends State<EditorScreen> {
             icon: Icon(Icons.arrow_back, color: t.text, size: 20),
           ),
           Expanded(
-            child: Text(tr(widget.category).toUpperCase(),
+            child: Text(tr(_activeCategory).toUpperCase(),
                 style: headingStyle(t, size: 14)),
           ),
           IconButton(
@@ -649,6 +660,64 @@ class _EditorScreenState extends State<EditorScreen> {
             ),
           ),
         ],
+      ),
+    );
+  }
+
+  void _switchCategory(String cat) {
+    if (cat == _activeCategory) return;
+    final List<FilterItem> mine =
+        _allFilters.where((FilterItem f) => f.category == cat).toList();
+    if (mine.isEmpty) return;
+    setState(() {
+      _activeCategory = cat;
+      _filters = mine;
+      _selected = 0;
+      _result = null;
+      _grade = null;
+      _gradeFor = -1;
+      _thumbs.clear();
+    });
+    _makeThumbs();
+  }
+
+  Widget _categoryBar(VTheme t) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 2, bottom: 6),
+      child: SizedBox(
+        height: 28,
+        child: ListView.separated(
+          scrollDirection: Axis.horizontal,
+          padding: EdgeInsets.symmetric(horizontal: t.variant == Variant.editorial ? 18 : 12),
+          itemCount: _categories.length,
+          separatorBuilder: (_, __) => const SizedBox(width: 6),
+          itemBuilder: (BuildContext c, int i) {
+            final String cat = _categories[i];
+            final bool on = cat == _activeCategory;
+            return GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: () => _switchCategory(cat),
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 150),
+                padding: const EdgeInsets.symmetric(horizontal: 11),
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: on ? t.accent.withValues(alpha: 0.18) : Colors.transparent,
+                  borderRadius: BorderRadius.circular(t.variant == Variant.brutal ? 0 : 99),
+                  border: Border.all(color: on ? t.accent : t.border),
+                ),
+                child: Text(
+                  tr(cat),
+                  style: TextStyle(
+                    fontSize: 11,
+                    fontWeight: on ? FontWeight.w700 : FontWeight.w500,
+                    color: on ? t.accent : t.muted,
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
       ),
     );
   }

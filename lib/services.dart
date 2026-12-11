@@ -91,6 +91,7 @@ class ServicesScreen extends StatefulWidget {
 class _ServicesScreenState extends State<ServicesScreen> {
   final TextEditingController _search = TextEditingController();
   String _query = '';
+  String _selectedCat = '';
 
   @override
   void dispose() {
@@ -210,10 +211,13 @@ class _ServicesScreenState extends State<ServicesScreen> {
     final Variant variant = widget.variant;
     final VTheme t = themeFor(variant);
     final String q = _query.trim().toLowerCase();
-    final List<ServiceSection> filtered = q.isEmpty
+    final List<ServiceSection> byCat = _selectedCat.isEmpty
         ? kServiceSections
+        : kServiceSections.where((ServiceSection s) => s.key == _selectedCat).toList();
+    final List<ServiceSection> filtered = q.isEmpty
+        ? byCat
         : <ServiceSection>[
-            for (final ServiceSection s in kServiceSections)
+            for (final ServiceSection s in byCat)
               if (s.items.any((Service item) =>
                   item.key.toLowerCase().contains(q) ||
                   item.label.toLowerCase().contains(q)))
@@ -278,6 +282,21 @@ class _ServicesScreenState extends State<ServicesScreen> {
               ),
             ),
           ),
+          SizedBox(
+            height: 34,
+            child: ListView(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.symmetric(horizontal: 14),
+              children: <Widget>[
+                _catChip(t, '', tr('All')),
+                for (final ServiceSection s in kServiceSections) ...<Widget>[
+                  const SizedBox(width: 8),
+                  _catChip(t, s.key, tr(s.title)),
+                ],
+              ],
+            ),
+          ),
+          const SizedBox(height: 8),
           Expanded(
             child: filtered.isEmpty
                 ? Center(
@@ -314,9 +333,18 @@ class _ServicesScreenState extends State<ServicesScreen> {
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: <Widget>[
-                                    Icon(item.icon,
-                                        size: 24,
-                                        color: item.status == FeatureStatus.needsModel ? t.muted : t.accent),
+                                    Container(
+                                      width: 34,
+                                      height: 34,
+                                      decoration: BoxDecoration(
+                                        color: (item.status == FeatureStatus.needsModel ? t.muted : t.accent)
+                                            .withValues(alpha: 0.12),
+                                        borderRadius: BorderRadius.circular(t.variant == Variant.brutal ? 0 : 10),
+                                      ),
+                                      child: Icon(item.icon,
+                                          size: 20,
+                                          color: item.status == FeatureStatus.needsModel ? t.muted : t.accent),
+                                    ),
                                     const Spacer(),
                                     Text(
                                       tr(item.label),
@@ -382,6 +410,32 @@ class _ServicesScreenState extends State<ServicesScreen> {
     return Scaffold(
       backgroundColor: t.bg,
       body: t.glass ? Container(decoration: kGlassBackdrop, child: body) : body,
+    );
+  }
+
+  Widget _catChip(VTheme t, String key, String label) {
+    final bool on = _selectedCat == key;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () => setState(() => _selectedCat = key),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 160),
+        padding: const EdgeInsets.symmetric(horizontal: 14),
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: on ? t.accent : t.surface,
+          borderRadius: BorderRadius.circular(t.variant == Variant.brutal ? 0 : 99),
+          border: Border.all(color: on ? t.accent : t.border),
+        ),
+        child: Text(
+          label,
+          style: TextStyle(
+            fontSize: 12,
+            fontWeight: on ? FontWeight.w700 : FontWeight.w500,
+            color: on ? (t.variant == Variant.brutal ? Colors.black : t.bg) : t.text,
+          ),
+        ),
+      ),
     );
   }
 }

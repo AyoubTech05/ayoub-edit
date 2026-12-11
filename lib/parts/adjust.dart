@@ -30,12 +30,14 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
   double _saturation = 1;
   double _warmth = 0;
   double _vignette = 0;
+  double _clarity = 0;
+  double _fade = 0;
   // The values as of the last load or save: dirty means the picture is different
   // right now, not that an undo step exists.
-  List<double> _snap = <double>[0, 1, 1, 0, 0];
-  List<double> get _now => <double>[_brightness, _contrast, _saturation, _warmth, _vignette];
+  List<double> _snap = <double>[0, 1, 1, 0, 0, 0, 0];
+  List<double> get _now => <double>[_brightness, _contrast, _saturation, _warmth, _vignette, _clarity, _fade];
   bool get _dirtyVsSaved {
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 7; i++) {
       if ((_now[i] - _snap[i]).abs() > 0.001) return true;
     }
     return false;
@@ -148,6 +150,15 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
       final ByteData? bd = await fi.image.toByteData(format: ui.ImageByteFormat.rawRgba);
       if (bd == null) throw StateError('decode failed');
       final Uint8List px = bd.buffer.asUint8List(bd.offsetInBytes, bd.lengthInBytes);
+      // Optional 3x3 unsharp-mask clarity pass on luminance before tone mapping.
+      Uint8List? lumSnap;
+      if (_clarity > 0.01) {
+        lumSnap = Uint8List(w * h);
+        for (int i = 0; i < w * h; i++) {
+          final int p = i * 4;
+          lumSnap[i] = ((px[p] * 54 + px[p + 1] * 183 + px[p + 2] * 19) >> 8).clamp(0, 255);
+        }
+      }
       // each pixel is read before it is written, so the result goes back into
       // the same buffer: no second full-size copy (about 27 MB at 6.8 MP)
       final Uint8List out = px;
@@ -155,6 +166,8 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
       final double sBase = 1 + (_saturation - 1) * 0.30;
       final double bAdd = _brightness * 0.20;
       final double warm = _warmth * 0.04;
+      final double fadeAmt = _fade * 0.45;
+      final double clarityAmt = _clarity * 0.85;
       // how dark is the photo? the shadow lift scales with need, so an already
       // bright photo keeps its contrast instead of washing out
       double meanSum = 0;
@@ -261,6 +274,23 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
             g *= f;
             b *= f;
           }
+          if (lumSnap != null && x > 0 && x < w - 1 && y > 0 && y < h - 1) {
+            final int idx = y * w + x;
+            final int avg = (lumSnap[idx - 1] +
+                    lumSnap[idx + 1] +
+                    lumSnap[idx - w] +
+                    lumSnap[idx + w]) >>
+                2;
+            final double delta = (lumSnap[idx] - avg) / 255.0 * clarityAmt;
+            r += delta;
+            g += delta;
+            b += delta;
+          }
+          if (fadeAmt > 0) {
+            r = fadeAmt + r * (1 - fadeAmt);
+            g = fadeAmt + g * (1 - fadeAmt);
+            b = fadeAmt + b * (1 - fadeAmt);
+          }
           out[p] = (r * 255).round().clamp(0, 255);
           out[p + 1] = (g * 255).round().clamp(0, 255);
           out[p + 2] = (b * 255).round().clamp(0, 255);
@@ -308,24 +338,28 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
         _photo = p;
         _result = null;
         _showOriginal = false;
-        _snap = <double>[0, 1, 1, 0, 0];
+        _snap = <double>[0, 1, 1, 0, 0, 0, 0];
         _brightness = 0;
         _contrast = 1;
         _saturation = 1;
         _warmth = 0;
         _vignette = 0;
+        _clarity = 0;
+        _fade = 0;
       });
     }
   }
 
-  void _applyPreset(double b, double c, double s, double w, double v) {
-    final double ob = _brightness, oc = _contrast, os = _saturation, ow = _warmth, ov = _vignette;
+  void _applyPreset(double b, double c, double s, double w, double v, double cl, double fd) {
+    final double ob = _brightness, oc = _contrast, os = _saturation, ow = _warmth, ov = _vignette, ocl = _clarity, ofd = _fade;
     record(() {
       _brightness = ob;
       _contrast = oc;
       _saturation = os;
       _warmth = ow;
       _vignette = ov;
+      _clarity = ocl;
+      _fade = ofd;
     });
     setState(() {
       _brightness = b;
@@ -333,18 +367,22 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
       _saturation = s;
       _warmth = w;
       _vignette = v;
+      _clarity = cl;
+      _fade = fd;
     });
     _kick();
   }
 
-  static const List<(String, double, double, double, double, double)> _presets =
-      <(String, double, double, double, double, double)>[
-    ('Auto', 0.08, 1.14, 1.15, 0.08, 0.14),
-    ('Natural', 0.04, 1.06, 1.08, 0.04, 0.05),
-    ('Vivid', 0.06, 1.18, 1.32, 0.10, 0.10),
-    ('Warm', 0.05, 1.08, 1.10, 0.42, 0.12),
-    ('Moody', -0.06, 1.22, 0.85, -0.15, 0.36),
-    ('B&W', 0.02, 1.20, 0.30, 0.0, 0.25),
+  static const List<(String, double, double, double, double, double, double, double)> _presets =
+      <(String, double, double, double, double, double, double, double)>[
+    ('Auto', 0.08, 1.14, 1.15, 0.08, 0.14, 0.22, 0.0),
+    ('Natural', 0.04, 1.06, 1.08, 0.04, 0.05, 0.12, 0.0),
+    ('Vivid', 0.06, 1.18, 1.34, 0.10, 0.10, 0.30, 0.0),
+    ('Warm', 0.05, 1.08, 1.12, 0.45, 0.14, 0.10, 0.04),
+    ('Moody', -0.06, 1.22, 0.85, -0.15, 0.36, 0.25, 0.08),
+    ('Cinema', 0.02, 1.16, 0.92, -0.12, 0.28, 0.20, 0.14),
+    ('Matte', 0.04, 1.04, 0.94, 0.06, 0.10, 0.08, 0.26),
+    ('B&W', 0.02, 1.22, 0.30, 0.0, 0.25, 0.28, 0.06),
   ];
 
   Widget _presetStrip(VTheme t) {
@@ -357,15 +395,17 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
           itemCount: _presets.length,
           separatorBuilder: (_, __) => const SizedBox(width: 8),
           itemBuilder: (BuildContext c, int i) {
-            final (String name, double b, double ct, double s, double w, double v) = _presets[i];
+            final (String name, double b, double ct, double s, double w, double v, double cl, double fd) = _presets[i];
             final bool active = (_brightness - b).abs() < 0.02 &&
                 (_contrast - ct).abs() < 0.02 &&
                 (_saturation - s).abs() < 0.02 &&
                 (_warmth - w).abs() < 0.02 &&
-                (_vignette - v).abs() < 0.02;
+                (_vignette - v).abs() < 0.02 &&
+                (_clarity - cl).abs() < 0.02 &&
+                (_fade - fd).abs() < 0.02;
             return GestureDetector(
               behavior: HitTestBehavior.opaque,
-              onTap: _saving ? null : () => _applyPreset(b, ct, s, w, v),
+              onTap: _saving ? null : () => _applyPreset(b, ct, s, w, v, cl, fd),
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 14),
                 alignment: Alignment.center,
@@ -461,13 +501,15 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
                   onPressed: _saving
                       ? null
                       : () {
-                          final double ob = _brightness, oc = _contrast, os = _saturation, ow = _warmth, ov = _vignette;
+                          final double ob = _brightness, oc = _contrast, os = _saturation, ow = _warmth, ov = _vignette, ocl = _clarity, ofd = _fade;
                           record(() {
                             _brightness = ob;
                             _contrast = oc;
                             _saturation = os;
                             _warmth = ow;
                             _vignette = ov;
+                            _clarity = ocl;
+                            _fade = ofd;
                           });
                           setState(() {
                             _brightness = 0;
@@ -475,6 +517,8 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
                             _saturation = 1;
                             _warmth = 0;
                             _vignette = 0;
+                            _clarity = 0;
+                            _fade = 0;
                             _result = null;
                             _showOriginal = false;
                           });
@@ -518,6 +562,10 @@ class _AdjustmentsScreenState extends State<AdjustmentsScreen> with Undoable<Adj
             onStart: () { final double o = _warmth; record(() => _warmth = o); }),
         sliderRow(t, tr('Vignette'), _vignette, 0, 0.7, (double v) { setState(() => _vignette = v); _kick(); },
             onStart: () { final double o = _vignette; record(() => _vignette = o); }),
+        sliderRow(t, tr('Clarity'), _clarity, 0, 0.6, (double v) { setState(() => _clarity = v); _kick(); },
+            onStart: () { final double o = _clarity; record(() => _clarity = o); }),
+        sliderRow(t, tr('Fade'), _fade, 0, 0.35, (double v) { setState(() => _fade = v); _kick(); },
+            onStart: () { final double o = _fade; record(() => _fade = o); }),
         const SizedBox(height: 28),
       ],
     );
